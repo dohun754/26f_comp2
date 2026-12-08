@@ -1,0 +1,16 @@
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+# ozimmu orig, gemmul8 on
+method,m,n,k,phi,S,seconds,tflops,max_rel,mean_rel,max_ab
+dgemm,8192,8192,512,0.50,0,1.222437e-01,0.5622,nan,nan,nan
+v4:8,8192,8192,512,0.50,8,1.828787e-02,3.7577,nan,nan,nan
+v5:13,8192,8192,512,0.50,13,1.623561e-02,4.2326,nan,nan,nan
+v5:14,8192,8192,512,0.50,14,1.731379e-02,3.9691,nan,nan,nan
+gemmul8f:14,8192,8192,512,0.50,14,2.219656e-02,3.0960,nan,nan,nan
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+# ozimmu orig, gemmul8 on
+method,m,n,k,phi,S,seconds,tflops,max_rel,mean_rel,max_ab
+dgemm,8192,8192,8192,0.50,0,2.028206e+00,0.5421,nan,nan,nan
+v4:8,8192,8192,8192,0.50,8,2.457417e-01,4.4743,nan,nan,nan
+v5:13,8192,8192,8192,0.50,13,3.753344e-01,2.9294,nan,nan,nan
+v5:14,8192,8192,8192,0.50,14,4.341625e-01,2.5325,nan,nan,nan
+gemmul8f:14,8192,8192,8192,0.50,14,1.170014e-01,9.3974,nan,nan,nan

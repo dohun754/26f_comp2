@@ -1,0 +1,3 @@
+Generating SQLite file results/pilot/native16k.sqlite from results/pilot/native16k.nsys-rep
+Processing [results/pilot/native16k.sqlite] with [/usr/local/cuda-13.0/nsight-systems-2025.3.2/host-linux-x64/reports/cuda_gpu_trace.py] to [results/pilot/native16k_cuda_gpu_trace.csv]... PROCESSED
+

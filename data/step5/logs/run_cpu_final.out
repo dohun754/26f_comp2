@@ -1,0 +1,66 @@
+srun: job 731346 queued and waiting for resources
+srun: job 731346 has been allocated resources
+make: Entering directory '<home>/proj/src'
+/usr/local/cuda/bin/nvcc -O3 -std=c++17 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -DOZ_HAVE_CBLAS -I<home>/proj/ext/openblas/include -Xptxas -warn-spills -o ../bin/host/ozgemm ozgemm.cu ozaki.cu ozaki_fused.cu chol.cu testutil.cu -lcublas -lcusolver -L<home>/proj/ext/openblas/lib -lopenblas -Xlinker -rpath -Xlinker <home>/proj/ext/openblas/lib
+ozaki.cu(170): warning #128-D: loop is not reachable
+    for (int s = 0; s < S; ++s, q -= (ENC == ENC_U8 ? 8 : 7)) {
+    ^
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" at line 201
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" at line 235
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t) [with ENC=2]" at line 248
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi16ELb1ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 676 bytes spill stores, 680 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi16ELb1ELi0ELb1ELb1ELi4EEEvPKaS2_miiiPKiS4_iiddPdib', 144 bytes spill stores, 144 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi32ELb0ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 728 bytes spill stores, 732 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi32ELb0ELi0ELb1ELb1ELi4EEEvPKaS2_miiiPKiS4_iiddPdib', 84 bytes spill stores, 88 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi16ELb1ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 396 bytes spill stores, 400 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi32ELb0ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 396 bytes spill stores, 400 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi8ELi32ELb1ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 140 bytes spill stores, 140 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi8ELi32ELb0ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 120 bytes spill stores, 120 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi8ELi32ELb1ELi0ELb0ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 136 bytes spill stores, 136 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi8ELi32ELb1ELi0ELb1ELb0ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 124 bytes spill stores, 124 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi7ELi32ELb1ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 40 bytes spill stores, 48 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi16ELb1ELi1ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 164 bytes spill stores, 168 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi32ELb0ELi1ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 236 bytes spill stores, 244 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi16ELb1ELi1ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 68 bytes spill stores, 72 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi32ELb0ELi1ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 60 bytes spill stores, 68 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi16ELb1ELi2ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 164 bytes spill stores, 168 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi32ELb0ELi2ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 236 bytes spill stores, 244 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi16ELb1ELi2ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 68 bytes spill stores, 72 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi32ELb0ELi2ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 60 bytes spill stores, 68 bytes spill loads
+make: Leaving directory '<home>/proj/src'
+method,m,n,k,threads,seconds,gflops,max_rel,max_ab,run
+cpu_openblas,1024,1024,1024,32,3.458754e-03,620.884,nan,nan,1
+cpu_openblas,2048,2048,2048,32,2.416952e-02,710.807,nan,nan,1
+cpu_openblas,4096,4096,4096,32,1.831328e-01,750.488,2.616e-08,1.344e-16,1
+cpu_openblas,8192,8192,8192,32,1.466249e+00,749.880,nan,nan,1
+cpu_openblas,16384,16384,16384,32,1.158063e+01,759.552,nan,nan,1
+cpu_openblas,1024,1024,1024,32,3.118127e-03,688.709,nan,nan,2
+cpu_openblas,2048,2048,2048,32,2.450004e-02,701.218,nan,nan,2
+cpu_openblas,4096,4096,4096,32,1.833185e-01,749.728,2.616e-08,1.344e-16,2
+cpu_openblas,8192,8192,8192,32,1.457476e+00,754.394,nan,nan,2
+cpu_openblas,16384,16384,16384,32,1.151515e+01,763.871,nan,nan,2
+cpu_openblas,1024,1024,1024,32,3.302829e-03,650.195,nan,nan,3
+cpu_openblas,2048,2048,2048,32,2.330261e-02,737.251,nan,nan,3
+cpu_openblas,4096,4096,4096,32,1.835861e-01,748.635,2.616e-08,1.344e-16,3
+cpu_openblas,8192,8192,8192,32,1.466875e+00,749.560,nan,nan,3
+cpu_openblas,16384,16384,16384,32,1.156106e+01,760.838,nan,nan,3
+method,m,n,k,threads,seconds,gflops,max_rel,max_ab
+cpu_openblas,4096,4096,4096,1,4.513165e+00,30.453,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,2,2.487065e+00,55.262,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,4,1.252380e+00,109.742,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,8,6.642708e-01,206.902,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,16,3.585424e-01,383.327,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,32,1.852804e-01,741.789,2.616e-08,1.344e-16
+method,m,n,k,threads,seconds,gflops,max_rel,max_ab
+cpu_openblas,4096,4096,4096,16,3.589207e-01,382.923,2.616e-08,1.344e-16
+cpu_omp,4096,4096,4096,16,2.177665e+00,63.113,8.337e-08,8.257e-16
+cpu_openblas,4096,4096,4096,32,1.898095e-01,724.089,2.616e-08,1.344e-16
+cpu_omp,4096,4096,4096,32,1.226197e+00,112.086,8.337e-08,8.257e-16
+method,n,nb,phi,seconds,tflops,potrf_s,trsm_s,probe_s,update_s,smin,smax,fallbacks,info,berr_comp,berr_comp_mean,berr_norm
+cpu,4096,0,0.50,1.816703e+00,0.0126,,,,,,,,0,6.259e-16,2.335e-17,2.946e-16
+cpu,8192,0,0.50,4.040385e+00,0.0454,,,,,,,,0,6.104e-16,1.863e-17,3.037e-16
+cpu,16384,0,0.50,1.371189e+01,0.1069,,,,,,,,0,nan,nan,nan

@@ -1,0 +1,15 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[xbar stacked, bar width=10pt, xlabel={time per call (ms), $m=n=k=8192$, $S=8$},
+  symbolic y coords={v3,v2,v1}, ytick={v3,v2,v1}, yticklabels={Fused-7,Levelwise,Pairwise}, enlarge y limits=0.3,
+  xmin=0, height=4.6cm, width=8.2cm,
+  legend style={at={(0.5,1.04)}, anchor=south}, legend columns=3, ymajorgrids=false]
+\addplot[fill=gray!60, draw=black] table[y=method, x=split] {data/breakdown_8192.dat};
+\addplot[fill=blue!45, draw=black] table[y=method, x=gemm] {data/breakdown_8192.dat};
+\addplot[fill=orange!60, draw=black] table[y=method, x=accum] {data/breakdown_8192.dat};
+\legend{slicing, INT8 products, FP64 accumulation}
+\end{axis}
+\end{tikzpicture}
+\end{document}

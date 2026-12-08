@@ -1,0 +1,17 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[xlabel={matrix size $n$ ($m=n=k$)}, ylabel={TFLOPS (FP64-equivalent)},
+  xmode=log, log basis x=2, xtick={1024,2048,4096,8192,16384},
+  xticklabels={1024,2048,4096,8192,16384}, ymode=log, ymin=0.1, ymax=10,
+  legend pos=outer north east]
+\addplot[cV4] table[x=n,y=v4] {data/cpu_gpu.dat};
+\addplot[cV4, densely dashed, mark options={solid, fill=white}] table[x=n,y=v4_pcie] {data/cpu_gpu.dat};
+\addplot[cCPU] table[x=n,y=cpu] {data/cpu_gpu.dat};
+\addplot[cDG] table[x=n,y=dgemm] {data/cpu_gpu.dat};
+\addplot[cDG, densely dashed, mark options={solid, fill=white}] table[x=n,y=dgemm_pcie] {data/cpu_gpu.dat};
+\legend{Fused-8 ($S=8$), Fused-8 + PCIe copies, CPU OpenBLAS (32 cores), cuBLAS DGEMM, DGEMM + PCIe copies}
+\end{axis}
+\end{tikzpicture}
+\end{document}

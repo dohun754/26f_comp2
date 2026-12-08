@@ -1,0 +1,2 @@
+name, clocks.max.sm [MHz], clocks.max.memory [MHz], power.limit [W]
+Tesla V100-DGXS-16GB, 1530 MHz, 877 MHz, 300.00 W

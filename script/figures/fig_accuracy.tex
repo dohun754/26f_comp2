@@ -1,0 +1,26 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\pgfplotstableread{data/acc_dgemm.dat}\dg
+\pgfplotstablegetelem{0}{max_ab}\of\dg \let\dgA\pgfplotsretval
+\pgfplotstablegetelem{1}{max_ab}\of\dg \let\dgB\pgfplotsretval
+\pgfplotstablegetelem{2}{max_ab}\of\dg \let\dgC\pgfplotsretval
+\pgfplotstablegetelem{3}{max_ab}\of\dg \let\dgD\pgfplotsretval
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[ymode=log, xlabel={number of slices $S$ ($m=n=k=4096$)},
+  ylabel={$\max_{ij}|\hat c_{ij}-c_{ij}|/(|A||B|)_{ij}$}, xtick={3,4,...,12},
+  width=8.2cm, height=6cm, legend style={at={(1.03,0.5)}, anchor=west},
+  ymin=1e-18, ymax=10]
+\addplot[blue!70!black, mark=*, mark size=1.5pt, thick] table[x=S,y=max_ab] {data/acc_phi0.5.dat};
+\addplot[orange!85!black, mark=square*, mark size=1.5pt, thick] table[x=S,y=max_ab] {data/acc_phi1.dat};
+\addplot[red!75!black, mark=triangle*, mark size=2pt, thick] table[x=S,y=max_ab] {data/acc_phi2.dat};
+\addplot[violet, mark=diamond*, mark size=2pt, thick] table[x=S,y=max_ab] {data/acc_phi4.dat};
+\addplot[blue!70!black, dashed, domain=3:12, samples=2, forget plot] {\dgA};
+\addplot[orange!85!black, dashed, domain=3:12, samples=2, forget plot] {\dgB};
+\addplot[red!75!black, dashed, domain=3:12, samples=2, forget plot] {\dgC};
+\addplot[violet, dashed, domain=3:12, samples=2, forget plot] {\dgD};
+\addlegendimage{black, dashed}
+\legend{$\phi=0.5$, $\phi=1$, $\phi=2$, $\phi=4$, cuBLAS DGEMM}
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,5 @@
+kind tflops
+dgemm 0.537
+sgemm 14.36
+hgemm 91.417
+igemm_tn 164.499

@@ -1,0 +1,4 @@
+make: Entering directory '<project>/src'
+make: '../bin/v100/ozgemm' is up to date.
+make: Leaving directory '<project>/src'
+exit 0

@@ -1,0 +1,42 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.1cm},
+  width=7.4cm, height=5.0cm, ymin=0, ymax=10.5, ytick={0,2,...,10},
+  xmode=log, log basis x=2,
+  error bars/error bar style={thin}, error bars/error mark options={rotate=90, mark size=1.5pt}]
+\nextgroupplot[title={(a) inner dimension ($m=n=8192$)}, xlabel={$k$},
+  ylabel={TFLOPS (FP64-equivalent)},
+  xtick={256,512,1024,2048,4096,8192}, xticklabels={256,512,1024,2048,4096,8192},
+  legend to name=cmpleg, legend columns=3,
+  legend style={/tikz/every even column/.append style={column sep=8pt}}]
+\addplot[cV5, error bars/.cd, y dir=both, y explicit]
+  table[x=k, y=med, y error plus expr=\thisrow{hi}-\thisrow{med},
+        y error minus expr=\thisrow{med}-\thisrow{lo}] {data/step10_k_v5_14.dat};
+\addplot[cV6] table[x=k, y=med] {data/c1_k_v6_auto.dat};
+\addplot[cV4] table[x=k, y=med] {data/step10_k_v4_8.dat};
+\addplot[cG8, error bars/.cd, y dir=both, y explicit]
+  table[x=k, y=med, y error plus expr=\thisrow{hi}-\thisrow{med},
+        y error minus expr=\thisrow{med}-\thisrow{lo}] {data/step10_k_gemmul8f_14.dat};
+\addplot[cOZH] table[x=k, y=med] {data/step10_k_ozimmu_h_8.dat};
+\addplot[cDG, mark=none, densely dotted] table[x=k, y=med] {data/step10_k_dgemm.dat};
+\legend{{this work, Fused-CRT (Ozaki-II, $N=14$)}, {this work, Hybrid (automatic, with the choice)},
+  {this work, Fused-8 (Ozaki-I, $S=8$)}, {GEMMul8 fast ($N=14$)}, {ozIMMU-H ($S=8$)}, cuBLAS DGEMM}
+\nextgroupplot[title={(b) square ($m=n=k$)}, xlabel={$n$},
+  xtick={1024,2048,4096,8192,16384}, xticklabels={1024,2048,4096,8192,16384}]
+\addplot[cV5, error bars/.cd, y dir=both, y explicit]
+  table[x=n, y=med, y error plus expr=\thisrow{hi}-\thisrow{med},
+        y error minus expr=\thisrow{med}-\thisrow{lo}] {data/step10_sizes_v5_14.dat};
+\addplot[cV6] table[x=n, y=med] {data/c1_sizes_v6_auto.dat};
+\addplot[cV4] table[x=n, y=med] {data/step10_sizes_v4_8.dat};
+\addplot[cG8, error bars/.cd, y dir=both, y explicit]
+  table[x=n, y=med, y error plus expr=\thisrow{hi}-\thisrow{med},
+        y error minus expr=\thisrow{med}-\thisrow{lo}] {data/step10_sizes_gemmul8f_14.dat};
+\addplot[cOZH] table[x=n, y=med] {data/step10_sizes_ozimmu_h_8.dat};
+\addplot[cDG, mark=none, densely dotted] table[x=n, y=med] {data/step10_sizes_dgemm.dat};
+\end{groupplot}
+\node at ($(group c1r1.south)!0.5!(group c2r1.south)+(0,-1.45cm)$)
+  {\pgfplotslegendfromname{cmpleg}};
+\end{tikzpicture}
+\end{document}

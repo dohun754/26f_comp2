@@ -1,0 +1,15 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[ybar, bar width=9pt, ymode=log, log origin=infty, ymin=0.3, ymax=2000,
+  ylabel={TFLOPS / TOPS ($n=8192$)}, symbolic x coords={dgemm,sgemm,hgemm,igemm_tn},
+  xtick=data, xticklabels={DGEMM, SGEMM, FP16 TC, INT8 TC}, enlarge x limits=0.18, width=8.4cm,
+  legend style={at={(0.5,1.04)}, anchor=south}, legend columns=2, nodes near coords, every node near coord/.append style={font=\tiny, rotate=90, anchor=west},
+  point meta=rawy, nodes near coords={\pgfmathprintnumber[fixed,precision=1]{\pgfplotspointmeta}}]
+\addplot[fill=red!55, draw=black] table[x=kind, y=tflops] {data/raw_titan.dat};
+\addplot[fill=gray!45, draw=black] table[x=kind, y=tflops] {data/raw_v100.dat};
+\legend{TITAN RTX (sm\_75), V100 (sm\_70)}
+\end{axis}
+\end{tikzpicture}
+\end{document}

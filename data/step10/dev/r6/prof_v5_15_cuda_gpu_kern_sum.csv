@@ -1,0 +1,6 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+96.1,82404961,1,82404961.0,82404961.0,82404961,82404961,0.0,"<unnamed>::mod_kernel(const signed char *, const signed char *, unsigned long, int, int, int, int, int, int, int, const int *, const int *, int, int, double, double, double *, int, bool)"
+1.1,956135,1,956135.0,956135.0,956135,956135,0.0,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *)"
+1.0,889607,1,889607.0,889607.0,889607,889607,0.0,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *)"
+0.9,780102,1,780102.0,780102.0,780102,780102,0.0,"void <unnamed>::res_cols<(int)15>(const double *, int, int, int, int, unsigned long, int, const int *, signed char *)"
+0.9,762982,1,762982.0,762982.0,762982,762982,0.0,"void <unnamed>::res_rows<(int)15>(const double *, int, int, int, int, int, unsigned long, int, const int *, signed char *)"

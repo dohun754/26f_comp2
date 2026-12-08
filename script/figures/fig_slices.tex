@@ -1,0 +1,13 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[xlabel={number of slices $S$ ($m=n=k=8192$)}, ylabel={TFLOPS (FP64-equivalent)},
+  xtick={4,5,6,7,8,9,10}, ymin=0, legend pos=north east]
+\addplot[cV2] table[x=S,y=tflops] {data/perf_S_oz_v2.dat};
+\addplot[cV3] table[x=S,y=tflops] {data/perf_S_oz_v3.dat};
+\addplot[cDG, mark=none, dashed, domain=4:10] {0.53};
+\legend{Levelwise, Fused-7, cuBLAS DGEMM}
+\end{axis}
+\end{tikzpicture}
+\end{document}

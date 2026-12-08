@@ -1,0 +1,9 @@
+srun: job 842281 queued and waiting for resources
+srun: job 842281 has been allocated resources
+make: Entering directory '<home>/proj/src'
+make: Nothing to be done for 'all'.
+make: Leaving directory '<home>/proj/src'
+make: Entering directory '<home>/proj/src'
+make: Nothing to be done for 'ext'.
+make: Leaving directory '<home>/proj/src'
+srun: error: a06: task 0: Exited with exit code 143

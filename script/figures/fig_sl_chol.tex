@@ -1,0 +1,30 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\usepackage[eulergreek]{sansmath}
+\renewcommand{\familydefault}{\sfdefault}
+\pgfplotsset{every axis/.append style={font=\small\sansmath, tick label style={font=\small\sansmath}}}
+\begin{document}
+\sansmath
+\begin{tikzpicture}
+% Cholesky, n = 16384, nb = 512: medians of five runs in seconds from
+%   data/step13 (chol*.csv, ozchol.csv, chol_cpu.csv; step13_tables.md and
+%   step13/step13_chol.dat): ours (Fused-8 with automatic S; Hybrid, which
+%   chose Fused-CRT for every update) with emulated panel,
+%   ozIMMU-H on lower block columns, GEMMul8 SYRK, cuSOLVER, LAPACK on 32 cores.
+\begin{axis}[xbar, width=9.6cm, height=5.4cm, bar width=9pt, xmin=0, xmax=3.3,
+  xlabel={seconds ($n=16384$)}, bar shift=0pt, y dir=reverse, enlarge y limits=0.12,
+  ytick={cuSOLVER,CPU,ozIMMU-H,GEMMul8,Fused-8,Hybrid},
+  symbolic y coords={cuSOLVER,CPU,ozIMMU-H,GEMMul8,Fused-8,Hybrid},
+  yticklabels={{cuSOLVER (FP64)},{CPU, 32 cores},{ozIMMU-H},{GEMMul8},{Fused-8 (ours)},{Hybrid (ours)}},
+  nodes near coords, nodes near coords align={horizontal},
+  every node near coord/.append style={font=\small\sansmath, /pgf/number format/fixed, /pgf/number format/fixed zerofill,
+    /pgf/number format/precision=2}, grid=none, xmajorgrids]
+\addplot[fill=black!55, draw=none] coordinates {(2.83,cuSOLVER)};
+\addplot[fill=pAqua, draw=none] coordinates {(2.71,CPU)};
+\addplot[fill=pYellow, draw=none] coordinates {(2.05,ozIMMU-H)};
+\addplot[fill=pRed, draw=none] coordinates {(0.800,GEMMul8)};
+\addplot[fill=pGreen, draw=none] coordinates {(0.554,Fused-8)};
+\addplot[fill=pBlue, draw=none] coordinates {(0.520,Hybrid)};
+\end{axis}
+\end{tikzpicture}
+\end{document}

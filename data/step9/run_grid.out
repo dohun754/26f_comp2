@@ -1,0 +1,11 @@
+srun: job 841343 queued and waiting for resources
+srun: job 841343 has been allocated resources
+make: Entering directory '<home>/proj/src'
+make: Nothing to be done for 'all'.
+make: Leaving directory '<home>/proj/src'
+make: Entering directory '<home>/proj/src'
+make: Nothing to be done for 'ext'.
+make: Leaving directory '<home>/proj/src'
+[2026-11-16T14:25:09.025] error: *** STEP 841343.0 ON a06 CANCELLED AT 2026-11-16T14:25:09 DUE TO TIME LIMIT ***
+srun: Job step aborted: Waiting up to 7 seconds for job step to finish.
+srun: error: Timed out waiting for job step to complete

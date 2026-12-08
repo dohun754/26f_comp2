@@ -1,0 +1,5 @@
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+method,n,nb,phi,seconds,tflops,potrf_s,trsm_s,probe_s,update_s,smin,smax,fallbacks,info,berr_comp,berr_comp_mean,berr_norm
+cpu,4096,0,0.50,9.844731e-02,0.2327,,,,,,,,0,6.259e-16,2.335e-17,2.946e-16
+cpu,8192,0,0.50,4.529836e-01,0.4045,,,,,,,,0,6.104e-16,1.863e-17,3.037e-16
+cpu,16384,0,0.50,2.702545e+00,0.5425,,,,,,,,0,nan,nan,nan

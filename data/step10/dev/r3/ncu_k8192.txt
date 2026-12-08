@@ -1,0 +1,70 @@
+==PROF== Connected to process 868295 (<home>/proj/bin/ozgemm)
+==PROF== Profiling "mod_kernel": 0%....
+==WARNING== Launching the workload is taking more time than expected. If this continues to hang, terminate the profile and re-try by profiling the range of all related launches using '--replay-mode range'. See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#replay for more details.
+50%....100% - 12 passes
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+==PROF== Disconnected from process 868295
+[868295] ozgemm@127.0.0.1
+  <unnamed>::mod_kernel(const signed char *, const signed char *, unsigned long, int, int, int, int, int, const int *, const int *, int, int, double, double, double *, int, bool) (8192, 1, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- --------------
+    Metric Name             Metric Unit   Metric Value
+    ----------------------- ----------- --------------
+    DRAM Frequency                  Ghz           6.46
+    SM Frequency                    Ghz           1.36
+    Elapsed Cycles                cycle    497,859,435
+    Memory Throughput                 %          64.44
+    DRAM Throughput                   %          64.44
+    Duration                         ms         364.73
+    L1/TEX Cache Throughput           %          39.51
+    L2 Cache Throughput               %          25.06
+    SM Active Cycles              cycle 492,392,774.12
+    Compute (SM) Throughput           %          22.45
+    ----------------------- ----------- --------------
+
+    OPT   Memory is more heavily utilized than Compute: Look at the Memory Workload Analysis section to identify the    
+          DRAM bottleneck. Check memory replay (coalescing) metrics to make sure you're efficiently utilizing the       
+          bytes transferred. Also consider whether it is possible to do more work per memory access (kernel fusion) or  
+          whether there are values you can (re)compute.                                                                 
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                          no data
+    Local Memory Spilling Request Overhead           %      no data
+    Memory Throughput                          Gbyte/s       399.39
+    Mem Busy                                         %        25.06
+    Max Bandwidth                                    %        64.44
+    L1/TEX Hit Rate                                  %         0.10
+    L2 Hit Rate                                      %        20.30
+    Mem Pipes Busy                                   %         9.85
+    -------------------------------------- ----------- ------------
+
+    Section: Warp State Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Warp Cycles Per Issued Instruction             cycle        16.41
+    Warp Cycles Per Executed Instruction           cycle        16.41
+    Avg. Active Threads Per Warp                                   32
+    Avg. Not Predicated Off Threads Per Warp                    31.23
+    ---------------------------------------- ----------- ------------
+
+    WRN   The optional metric smsp__pcsamp_sample_count could not be found. Collecting it as an additional metric could 
+          enable the rule to provide more guidance.                                                                     
+    ----- --------------------------------------------------------------------------------------------------------------
+    OPT   Est. Local Speedup: 59.54%                                                                                    
+          On average, each warp of this workload spends 9.8 cycles being stalled waiting for a scoreboard dependency on 
+          a L1TEX (local, global, surface, texture) operation. Find the instruction producing the data being waited     
+          upon to identify the culprit. To reduce the number of cycles waiting on L1TEX data accesses verify the        
+          memory access patterns are optimal for the target architecture, attempt to increase cache hit rates by        
+          increasing data locality (coalescing), or by changing the cache configuration. Consider moving frequently     
+          used data to shared memory. This stall type represents about 59.5% of the total average of 16.4 cycles        
+          between issuing two instructions.                                                                             
+    ----- --------------------------------------------------------------------------------------------------------------
+    INF   Check the Warp Stall Sampling (All Samples) table for the top stall locations in your source based on         
+          sampling data. The Profiling Guide                                                                            
+          (https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#metrics-reference) provides more details    
+          on each stall reason.                                                                                         
+

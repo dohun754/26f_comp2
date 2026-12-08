@@ -1,0 +1,14 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[xbar, width=7.6cm, height=5cm, xmin=0, xlabel={TFLOPS ($m=n=k=8192$, $S=8$)},
+  symbolic y coords={t12,t4,t2,t1,t8,t0}, ytick={t12,t4,t2,t1,t8,t0},
+  yticklabels={plain layout + unpadded, plain layout, one stage, no swizzle, unpadded stride, Fused-7},
+  bar width=7pt, nodes near coords, nodes near coords style={font=\footnotesize},
+  point meta=x, every node near coord/.append style={/pgf/number format/fixed,
+  /pgf/number format/precision=2}, grid=none, enlarge y limits=0.12, xmax=4.8]
+\addplot[fill=red!55, draw=red!75!black] table[x=n8192, y=case] {data/ablation.dat};
+\end{axis}
+\end{tikzpicture}
+\end{document}

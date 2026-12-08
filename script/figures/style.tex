@@ -1,0 +1,33 @@
+% Shared preamble for the standalone figures (pdflatex, pgfplots).
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\usetikzlibrary{calc}
+% One color per method in every figure. Hues from a palette checked for
+% color-vision deficiency over all pairs that share a figure; lines also
+% differ in marks, and the other libraries are dashed.
+\definecolor{pBlue}{HTML}{2A78D6}
+\definecolor{pViolet}{HTML}{6250D6}
+\definecolor{pMagenta}{HTML}{E87BA4}
+\definecolor{pGreen}{HTML}{008300}
+\definecolor{pAqua}{HTML}{1BAF7A}
+\definecolor{pRed}{HTML}{E34948}
+\definecolor{pYellow}{HTML}{C98500}
+\pgfplotsset{compat=1.18,
+  every axis/.append style={width=7.2cm, height=5cm, font=\small,
+    grid=major, grid style={gray!25}, tick label style={font=\footnotesize},
+    legend style={font=\footnotesize, draw=gray!50, fill=white, fill opacity=0.9,
+      text opacity=1}, legend cell align=left},
+  cDG/.style={black, mark=*, mark size=1.6pt, thick},
+  cV1/.style={blue!70!black, mark=square*, mark size=1.5pt, thick},
+  cV2/.style={pViolet, mark=triangle*, mark size=2pt, thick},
+  cV3/.style={pMagenta, mark=diamond*, mark size=2pt, thick},
+  cV4/.style={pGreen, mark=pentagon*, mark size=2pt, thick},
+  cV5/.style={pBlue, mark=*, mark size=1.7pt, thick},
+  cV6/.style={pBlue, mark=o, mark size=1.7pt, thick, densely dashed, mark options={solid}},
+  cG8/.style={pRed, mark=square*, mark size=1.5pt, thick, densely dashed, mark options={solid}},
+  cOZH/.style={pYellow, mark=triangle*, mark size=2pt, thick, densely dashed, mark options={solid}},
+  cU8/.style={violet, mark=x, mark size=2.5pt, thick, densely dashed},
+  cCPU/.style={pAqua, mark=o, mark size=1.8pt, thick},
+}

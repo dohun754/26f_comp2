@@ -1,0 +1,23 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.6cm}, width=6.6cm, height=5cm]
+\nextgroupplot[xlabel={number of slices $S$}, ylabel={Levelwise time per call (ms)},
+  xtick={4,5,6,7,8,9,10}, ymin=0, legend pos=north west, title={\small (a) $m=n=k=8192$}]
+\addplot[cV2, only marks] table[x=S,y=meas] {data/model_v2_S.dat};
+\addplot[black, thick] table[x=S,y=model] {data/model_v2_S.dat};
+\legend{measured, model}
+\nextgroupplot[xlabel={inner dimension $k$ ($m=n=8192$, $S=8$)}, ylabel={TFLOPS (FP64-equivalent)},
+  xmode=log, log basis x=2, ymin=0, ymax=4.8, legend pos=outer north east,
+  title={\small (b) small $k$}]
+\addplot[cV2, only marks] table[x=k,y=tflops] {data/st_perf_k_v2_S8.dat};
+\addplot[cV3, only marks] table[x=k,y=tflops] {data/st_perf_k_v3_S8.dat};
+\addplot[cV4, only marks] table[x=k,y=tflops] {data/st_perf_k_v4_S8.dat};
+\addplot[orange!85!black, thick] table[x=k,y=v2] {data/model_k.dat};
+\addplot[red!75!black, thick, dashed] table[x=k,y=v3] {data/model_k.dat};
+\addplot[green!45!black, thick, dashdotted] table[x=k,y=v4] {data/model_k.dat};
+\legend{Levelwise, Fused-7, Fused-8, Levelwise model, Fused-7 fit, Fused-8 fit}
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

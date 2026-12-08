@@ -1,0 +1,8 @@
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+method,n,nb,phi,seconds,tflops,potrf_s,trsm_s,probe_s,update_s,smin,smax,fallbacks,info,berr_comp,berr_comp_mean,berr_norm
+native,16384,512,0.50,6.682226e+00,0.2194,3.988611e-02,2.243154e-01,4.313600e-05,2.645307e+00,0,0,0,0,nan,nan,nan
+Collecting data...
+Generating '/tmp/nsys-report-8ea3.qdstrm'
+[1/1] [0%                          ] native16k.nsys-rep[1/1] [0%                          ] native16k.nsys-rep[1/1] [11%                         ] native16k.nsys-rep[1/1] [14%                         ] native16k.nsys-rep[1/1] [=16%                        ] native16k.nsys-rep[1/1] [=17%                        ] native16k.nsys-rep[1/1] [==18%                       ] native16k.nsys-rep[1/1] [=======36%                  ] native16k.nsys-rep[1/1] [=======37%                  ] native16k.nsys-rep[1/1] [=======38%                  ] native16k.nsys-rep[1/1] [========41%                 ] native16k.nsys-rep[1/1] [==========48%               ] native16k.nsys-rep[1/1] [==========49%               ] native16k.nsys-rep[1/1] [============56%             ] native16k.nsys-rep[1/1] [==============63%           ] native16k.nsys-rep[1/1] [==============64%           ] native16k.nsys-rep[1/1] [================70%         ] native16k.nsys-rep[1/1] [=================72%        ] native16k.nsys-rep[1/1] [======================92%   ] native16k.nsys-rep[1/1] [========================100%] native16k.nsys-rep[1/1] [========================100%] native16k.nsys-rep
+Generated:
+	<home>/proj/results/pilot/native16k.nsys-rep

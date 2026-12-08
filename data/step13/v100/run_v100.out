@@ -1,0 +1,14 @@
+make: Entering directory '<project>/src'
+/usr/local/cuda-11.8/bin/nvcc -O3 -std=c++17 -arch=sm_70 -lineinfo -Xcompiler -fopenmp,-O3,-march=native  -Xptxas -warn-spills -o ../bin/v100/ozgemm ozgemm.cu ozaki.cu ozaki_fused.cu ozaki_mod.cu chol.cu testutil.cu -lcublas -lcusolver 
+ozaki.cu(194): warning #128-D: loop is not reachable
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" 
+(225): here
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" 
+(259): here
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t, size_t) [with ENC=2]" 
+(273): here
+
+ptxas warning : Registers are spilled to local memory in function '_ZN45_GLOBAL__N__81d57cd8_12_ozaki_mod_cu_3e6574b410mod_kernelEPKaS1_miiiiiiiPKiS3_iiddPdib', 32 bytes spill stores, 32 bytes spill loads
+/usr/local/cuda-11.8/bin/nvcc -O3 -std=c++17 -arch=sm_70 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -o ../bin/v100/bench_gemm bench_gemm.cu -lcublas
+make: Leaving directory '<project>/src'

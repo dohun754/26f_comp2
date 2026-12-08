@@ -1,0 +1,15 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+88.0,89277424,1,89277424.0,89277424.0,89277424,89277424,0.0,"<unnamed>::mod_kernel(const signed char *, const signed char *, unsigned long, int, int, int, int, int, int, int, const int *, const int *, int, int, double, double, double *, int, bool)"
+3.6,3686974,1,3686974.0,3686974.0,3686974,3686974,0.0,turing_s1688gemm_fp16_256x128_ldg8_tn
+1.9,1911088,2,955544.0,955544.0,955304,955784,339.4,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *)"
+1.7,1776270,2,888135.0,888135.0,888039,888231,135.8,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *)"
+1.7,1723598,1,1723598.0,1723598.0,1723598,1723598,0.0,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+0.8,858343,1,858343.0,858343.0,858343,858343,0.0,"void <unnamed>::res_rows<(int)15>(const double *, int, int, int, int, int, unsigned long, int, const int *, signed char *)"
+0.8,780775,1,780775.0,780775.0,780775,780775,0.0,"void <unnamed>::res_cols<(int)15>(const double *, int, int, int, int, unsigned long, int, const int *, signed char *)"
+0.5,510756,1,510756.0,510756.0,510756,510756,0.0,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+0.5,506020,1,506020.0,506020.0,506020,506020,0.0,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+0.2,236706,1,236706.0,236706.0,236706,236706,0.0,"col_exp(const double *, int, int, int, int, int *)"
+0.2,226530,1,226530.0,226530.0,226530,226530,0.0,"row_exp(const double *, int, int, int, int *)"
+0.0,4512,2,2256.0,2256.0,2080,2432,248.9,"<unnamed>::max_gap(const int *, const int *, int, int *)"
+0.0,3360,2,1680.0,1680.0,1568,1792,158.4,"fill_int(int *, int, int)"
+0.0,1760,1,1760.0,1760.0,1760,1760,0.0,<unnamed>::fill2(int *)

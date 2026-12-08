@@ -1,0 +1,9 @@
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+# openblas OpenBLAS 0.3.34 NO_AFFINITY USE_OPENMP SKYLAKEX MAX_THREADS=64
+method,m,n,k,threads,seconds,gflops,max_rel,max_ab
+cpu_openblas,4096,4096,4096,1,4.513165e+00,30.453,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,2,2.487065e+00,55.262,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,4,1.252380e+00,109.742,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,8,6.642708e-01,206.902,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,16,3.585424e-01,383.327,2.616e-08,1.344e-16
+cpu_openblas,4096,4096,4096,32,1.852804e-01,741.789,2.616e-08,1.344e-16

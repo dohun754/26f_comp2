@@ -1,0 +1,7 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+70.2,104739532,45,2327545.2,2327533.0,2327085,2328205,274.1,"<unnamed>::accumulate_in_f64_kernel(double *, const int *, unsigned long, double)"
+27.5,41067050,45,912601.1,909893.0,785285,983589,40590.5,void cutlass::Kernel2<cutlass_75_tensorop_i8816gemm_s8_256x128_tn_align16>(T1::Params)
+1.4,2051052,1,2051052.0,2051052.0,2051052,2051052,0.0,"<unnamed>::axby_kernel(unsigned long, unsigned long, double, const double *, double, double *, unsigned long, const double *, const double *)"
+0.6,908165,1,908165.0,908165.0,908165,908165,0.0,"void <unnamed>::init_accumulator_buffer_kernel<double>(T1 *, unsigned long)"
+0.3,495683,2,247841.5,247841.5,215425,280258,45843.9,"void <unnamed>::split_int8_kernel<double, unsigned __int128>(signed char *, unsigned int, mtk::ozimmu::detail::real_type<T1>::type *, unsigned long, unsigned long, const T1 *, unsigned long, unsigned int, unsigned int, bool)"
+

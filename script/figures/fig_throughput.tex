@@ -1,0 +1,15 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[xmode=log, log basis x=2, xlabel={$m=n=k$}, ylabel={TFLOPS (FP64-equivalent)},
+  xtick={1024,2048,4096,8192,16384}, xticklabels={1024,2048,4096,8192,16384},
+  ymin=0, ymax=4.8, legend style={at={(1.03,0.5)}, anchor=west}]
+\addplot[cDG] table[x=x,y=tflops] {data/perf_n_dgemm.dat};
+\addplot[cV1] table[x=x,y=tflops] {data/perf_n_oz_v1.dat};
+\addplot[cV2] table[x=x,y=tflops] {data/perf_n_oz_v2.dat};
+\addplot[cV3] table[x=x,y=tflops] {data/perf_n_oz_v3.dat};
+\legend{cuBLAS DGEMM, Pairwise, Levelwise, Fused-7}
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,15 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[xlabel={number of slices $S$ ($m=n=k=8192$)}, ylabel={TFLOPS (FP64-equivalent)},
+  xtick={4,5,6,7,8,9,10}, ymode=log, ymin=0.3, ymax=30, legend pos=outer north east]
+\addplot[gray, thick, dashed] table[x=S,y=tflops] {data/st_S_ideal.dat};
+\addplot[cV2] table[x=S,y=tflops] {data/st_S_v2.dat};
+\addplot[cV3] table[x=S,y=tflops] {data/st_S_v3.dat};
+\addplot[cV4] table[x=S,y=tflops] {data/st_S_v4.dat};
+\addplot[cDG, mark=none, dotted, domain=4:10] {0.53};
+\legend{INT8 GEMM rate$/(S(S{+}1)/2)$, Levelwise, Fused-7, Fused-8, cuBLAS DGEMM}
+\end{axis}
+\end{tikzpicture}
+\end{document}

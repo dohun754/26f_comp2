@@ -1,0 +1,10 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+74.5,483450732,16,30215670.8,29520869.0,6785246,58148842,16240556.3,void cutlass::Kernel2<cutlass_75_tensorop_i8816gemm_s8_256x128_tn_align16>(T1::Params)
+10.0,65062023,2,32531011.5,32531011.5,32529172,32532851,2601.4,"gen_kernel(double *, int, int, int, double, unsigned long)"
+6.5,42057967,16,2628622.9,2341967.0,2287359,4631199,781942.9,"accumulate(const int *, int, int, int, int, bool, bool, double *, const int *, const int *, double, double, double *, int)"
+4.2,27142134,2,13571067.0,13571067.0,12535451,14606683,1464582.2,"split_rows(const double *, int, int, int, int, int, int, const int *, signed char *)"
+4.0,26083766,2,13041883.0,13041883.0,11739740,14344026,1841508.3,"split_cols(const double *, int, int, int, int, int, const int *, signed char *)"
+0.4,2411104,2,1205552.0,1205552.0,1109184,1301920,136284.9,"col_exp(const double *, int, int, int, int *)"
+0.4,2320030,2,1160015.0,1160015.0,1075711,1244319,119223.9,"row_exp(const double *, int, int, int, int *)"
+0.0,3264,2,1632.0,1632.0,1408,1856,316.8,"fill_int(int *, int, int)"
+

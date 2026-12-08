@@ -1,0 +1,54 @@
+==PROF== Connected to process 863716 (<home>/proj/bin/ozgemm)
+==PROF== Profiling "mod_kernel": 0%....50%....100% - 12 passes
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+==PROF== Disconnected from process 863716
+[863716] ozgemm@127.0.0.1
+  <unnamed>::mod_kernel(const signed char *, const signed char *, unsigned long, int, int, int, int, int, const int *, const int *, int, int, double, double, double *, int, bool) (8192, 1, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 7.5
+    Section: GPU Speed Of Light Throughput
+    ----------------------- ----------- -------------
+    Metric Name             Metric Unit  Metric Value
+    ----------------------- ----------- -------------
+    DRAM Frequency                  Ghz          6.45
+    SM Frequency                    Ghz          1.35
+    Elapsed Cycles                cycle    27,923,257
+    Memory Throughput                 %         29.20
+    DRAM Throughput                   %         14.94
+    Duration                         ms         20.54
+    L1/TEX Cache Throughput           %         52.47
+    L2 Cache Throughput               %         29.20
+    SM Active Cycles              cycle 27,604,696.42
+    Compute (SM) Throughput           %         33.11
+    ----------------------- ----------- -------------
+
+    OPT   This workload exhibits low compute throughput and memory bandwidth utilization relative to the peak           
+          performance of this device. Achieved compute throughput and/or memory bandwidth below 60.0% of peak           
+          typically indicate latency issues. Look at Scheduler Statistics and Warp State Statistics for potential       
+          reasons.                                                                                                      
+
+    Section: Memory Workload Analysis
+    -------------------------------------- ----------- ------------
+    Metric Name                            Metric Unit Metric Value
+    -------------------------------------- ----------- ------------
+    Local Memory Spilling Requests                          no data
+    Local Memory Spilling Request Overhead           %      no data
+    Memory Throughput                          Gbyte/s        92.43
+    Mem Busy                                         %        29.20
+    Max Bandwidth                                    %        28.62
+    L1/TEX Hit Rate                                  %         1.86
+    L2 Hit Rate                                      %        88.50
+    Mem Pipes Busy                                   %        28.62
+    -------------------------------------- ----------- ------------
+
+    Section: Warp State Statistics
+    ---------------------------------------- ----------- ------------
+    Metric Name                              Metric Unit Metric Value
+    ---------------------------------------- ----------- ------------
+    Warp Cycles Per Issued Instruction             cycle         6.01
+    Warp Cycles Per Executed Instruction           cycle         6.01
+    Avg. Active Threads Per Warp                                   32
+    Avg. Not Predicated Off Threads Per Warp                    31.38
+    ---------------------------------------- ----------- ------------
+
+    WRN   The optional metric smsp__pcsamp_sample_count could not be found. Collecting it as an additional metric could 
+          enable the rule to provide more guidance.                                                                     
+

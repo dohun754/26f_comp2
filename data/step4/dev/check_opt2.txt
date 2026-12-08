@@ -1,0 +1,110 @@
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+PASS split m=100 k=70 S=8 phi=1.000000
+PASS split m=257 k=129 S=5 phi=4.000000
+PASS zero row/col v1
+PASS zero row/col v2
+PASS zero row/col v3
+# dgemm   m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=1.335e-11 max_ab=4.097e-16
+# v1      m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=4.640e-11 max_ab=1.015e-15
+# v1      error/bound max = 2.381e-03
+PASS v1 within bound m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v2      m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=4.640e-11 max_ab=1.005e-15
+# v2      error/bound max = 8.242e-03
+PASS v2 within bound m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v3      m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=4.640e-11 max_ab=1.005e-15
+# v3      error/bound max = 8.242e-03
+PASS v3 within bound m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v1 vs v2: |difference|/bound max = 3.255e-04
+PASS v1~v2 m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0
+PASS v2==v3 bitwise m=64 n=64 k=64 S=8 phi=0.5 alpha=1.0 beta=0.0
+# dgemm   m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=4.783e-10 max_ab=4.546e-16
+# v1      m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=4.339e-10 max_ab=9.237e-16
+# v1      error/bound max = 1.281e-03
+PASS v1 within bound m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v2      m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=4.339e-10 max_ab=9.237e-16
+# v2      error/bound max = 4.435e-03
+PASS v2 within bound m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v3      m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=4.339e-10 max_ab=9.237e-16
+# v3      error/bound max = 4.435e-03
+PASS v3 within bound m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v1 vs v2: |difference|/bound max = 3.003e-04
+PASS v1~v2 m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0
+PASS v2==v3 bitwise m=1000 n=777 k=555 S=8 phi=0.5 alpha=1.0 beta=0.0
+# dgemm   m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0 max_rel=9.120e-11 max_ab=2.818e-15
+# v1      m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0 max_rel=3.508e-08 max_ab=5.467e-12
+# v1      error/bound max = 1.024e-03
+PASS v1 within bound m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0
+# v2      m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0 max_rel=3.508e-08 max_ab=5.467e-12
+# v2      error/bound max = 3.544e-03
+PASS v2 within bound m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0
+# v3      m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0 max_rel=3.508e-08 max_ab=5.467e-12
+# v3      error/bound max = 3.544e-03
+PASS v3 within bound m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0
+# v1 vs v2: |difference|/bound max = 3.754e-05
+PASS v1~v2 m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0
+PASS v2==v3 bitwise m=1000 n=777 k=555 S=8 phi=2.0 alpha=1.0 beta=0.0
+# dgemm   m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0 max_rel=2.810e-11 max_ab=8.563e-16
+# v1      m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0 max_rel=1.356e-11 max_ab=4.298e-16
+# v1      error/bound max = 4.155e-05
+PASS v1 within bound m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0
+# v2      m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0 max_rel=1.356e-11 max_ab=4.298e-16
+# v2      error/bound max = 1.774e-04
+PASS v2 within bound m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0
+# v3      m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0 max_rel=1.356e-11 max_ab=4.298e-16
+# v3      error/bound max = 1.774e-04
+PASS v3 within bound m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0
+# v1 vs v2: |difference|/bound max = 1.684e-05
+PASS v1~v2 m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0
+PASS v2==v3 bitwise m=512 n=256 k=1024 S=9 phi=1.0 alpha=2.0 beta=-1.0
+# dgemm   m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=6.237e-10 max_ab=6.974e-16
+# v1      m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=2.783e-09 max_ab=1.036e-15
+# v1      error/bound max = 7.192e-04
+PASS v1 within bound m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v2      m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=2.783e-09 max_ab=1.036e-15
+# v2      error/bound max = 2.490e-03
+PASS v2 within bound m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v3      m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=2.783e-09 max_ab=1.036e-15
+# v3      error/bound max = 2.490e-03
+PASS v3 within bound m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v1 vs v2: |difference|/bound max = 8.138e-05
+PASS v1~v2 m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0
+PASS v2==v3 bitwise m=2048 n=2048 k=2048 S=8 phi=0.5 alpha=1.0 beta=0.0
+# dgemm   m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0 max_rel=6.237e-10 max_ab=6.974e-16
+# v1      m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0 max_rel=1.968e-01 max_ab=1.544e-07
+# v1      error/bound max = 1.503e-02
+PASS v1 within bound m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0
+# v2      m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0 max_rel=1.968e-01 max_ab=1.544e-07
+# v2      error/bound max = 1.503e-02
+PASS v2 within bound m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0
+# v3      m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0 max_rel=1.968e-01 max_ab=1.544e-07
+# v3      error/bound max = 1.503e-02
+PASS v3 within bound m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0
+# v1 vs v2: |difference|/bound max = 0.000e+00
+PASS v1~v2 m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0
+PASS v2==v3 bitwise m=2048 n=2048 k=2048 S=4 phi=0.5 alpha=1.0 beta=0.0
+# dgemm   m=256 n=192 k=20000 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=9.012e-10 max_ab=1.061e-16
+# v1      m=256 n=192 k=20000 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=5.459e-10 max_ab=3.212e-16
+# v1      error/bound max = 1.879e-04
+PASS v1 within bound m=256 n=192 k=20000 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v2      m=256 n=192 k=20000 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=5.459e-10 max_ab=3.212e-16
+# v2      error/bound max = 6.505e-04
+PASS v2 within bound m=256 n=192 k=20000 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v3      m=256 n=192 k=20000 S=8 phi=0.5 alpha=1.0 beta=0.0 max_rel=5.551e-10 max_ab=3.212e-16
+# v3      error/bound max = 6.505e-04
+PASS v3 within bound m=256 n=192 k=20000 S=8 phi=0.5 alpha=1.0 beta=0.0
+# v1 vs v2: |difference|/bound max = 4.167e-06
+PASS v1~v2 m=256 n=192 k=20000 S=8 phi=0.5 alpha=1.0 beta=0.0
+# dgemm   m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2 max_rel=1.139e-12 max_ab=1.496e-16
+# v1      m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2 max_rel=2.034e-14 max_ab=2.937e-17
+# v1      error/bound max = 5.846e-06
+PASS v1 within bound m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2
+# v2      m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2 max_rel=1.738e-14 max_ab=2.937e-17
+# v2      error/bound max = 2.777e-05
+PASS v2 within bound m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2
+# v3      m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2 max_rel=1.738e-14 max_ab=2.937e-17
+# v3      error/bound max = 2.777e-05
+PASS v3 within bound m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2
+# v1 vs v2: |difference|/bound max = 4.829e-06
+PASS v1~v2 m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2
+PASS v2==v3 bitwise m=131 n=67 k=3001 S=10 phi=1.0 alpha=-0.5 beta=0.2
+# 0 failure(s)

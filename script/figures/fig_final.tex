@@ -1,0 +1,27 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[xlabel={matrix size $n$ ($m=n=k$)}, ylabel={TFLOPS (FP64-equivalent)},
+  xmode=log, log basis x=2, xtick={1024,2048,4096,8192,16384},
+  xticklabels={1024,2048,4096,8192,16384}, ymode=log, ymin=0.2, ymax=8,
+  ytick={0.25,0.5,1,2,4,8}, yticklabels={0.25,0.5,1,2,4,8},
+  legend pos=outer north east,
+  error bars/error bar style={thin}, error bars/error mark options={rotate=90, mark size=1.5pt}]
+\addplot[cV4, error bars/.cd, y dir=both, y explicit]
+  table[x=n, y=med, y error plus expr=\thisrow{hi}-\thisrow{med},
+        y error minus expr=\thisrow{med}-\thisrow{lo}] {data/fin_sizes_v4_S8.dat};
+\addplot[cV3, error bars/.cd, y dir=both, y explicit]
+  table[x=n, y=med, y error plus expr=\thisrow{hi}-\thisrow{med},
+        y error minus expr=\thisrow{med}-\thisrow{lo}] {data/fin_sizes_v3_S8.dat};
+\addplot[cV2, error bars/.cd, y dir=both, y explicit]
+  table[x=n, y=med, y error plus expr=\thisrow{hi}-\thisrow{med},
+        y error minus expr=\thisrow{med}-\thisrow{lo}] {data/fin_sizes_v2_S8.dat};
+\addplot[cV4, densely dashed, mark options={solid, fill=white}] table[x=n,y=v4_pcie] {data/fin_cpu_gpu.dat};
+\addplot[cCPU] table[x=n,y=cpu] {data/fin_cpu_gpu.dat};
+\addplot[cDG] table[x=n,y=dgemm] {data/fin_cpu_gpu.dat};
+\legend{Fused-8 ($S=8$), Fused-7 ($S=8$), Levelwise ($S=8$), Fused-8 + PCIe copies, CPU OpenBLAS (32 cores),
+  cuBLAS DGEMM}
+\end{axis}
+\end{tikzpicture}
+\end{document}

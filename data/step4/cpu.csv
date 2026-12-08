@@ -1,0 +1,6 @@
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+# omp threads 16
+method,m,n,k,threads,seconds,gflops,max_rel_vs_ref
+cpu_omp,1024,1024,1024,16,5.205264e-02,41.256,7.944e-09
+cpu_omp,2048,2048,2048,16,3.723266e-01,46.142,1.019e-08
+cpu_omp,4096,4096,4096,16,2.885215e+00,47.636,8.337e-08

@@ -1,0 +1,6 @@
+make: Entering directory '<home>/proj/src'
+make: Nothing to be done for 'all'.
+make: Leaving directory '<home>/proj/src'
+srun: Job step aborted: Waiting up to 7 seconds for job step to finish.
+[2026-10-28T19:55:35.997] error: *** STEP 731234.0 ON a06 CANCELLED AT 2026-10-28T19:55:35 DUE TO TIME LIMIT ***
+srun: error: Timed out waiting for job step to complete

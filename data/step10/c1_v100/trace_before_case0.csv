@@ -1,0 +1,1189 @@
+Start (ns),Duration (ns),CorrId,GrdX,GrdY,GrdZ,BlkX,BlkY,BlkZ,Reg/Trd,StcSMem (MB),DymSMem (MB),Bytes (MB),Throughput (MBps),SrcMemKd,DstMemKd,Device,Ctx,Strm,Name
+612155283,147263,1129,16384,1,1,256,1,1,32,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"gen_kernel(double *, int, int, int, double, unsigned long)"
+612303378,147039,1131,16384,1,1,256,1,1,32,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"gen_kernel(double *, int, int, int, double, unsigned long)"
+613597354,3360,1150,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+613619754,47519,1151,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+613672905,43360,1152,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+613722025,59872,1153,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+613787337,58079,1154,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+627567025,1434678,1205,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+629002631,3808,1207,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+629011815,1729429,1208,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+630745468,3040,1209,None,None,None,None,None,None,None,None,None,0.000,1.316,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+630782300,3232,1212,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+630788284,42111,1213,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+630831324,43295,1214,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+630875419,62336,1215,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+630939163,58047,1216,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+630998074,1434807,1218,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+632433937,3264,1220,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+632438193,1728469,1221,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+634169382,1856,1222,None,None,None,None,None,None,None,None,None,0.000,2.155,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+634210310,2944,1228,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+634214886,41600,1229,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+634257317,43072,1230,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+634301253,61504,1231,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+634363781,56736,1232,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+634421413,1432374,1234,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+635854843,3232,1236,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+635858907,1728917,1237,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+637589072,1472,1238,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+637608496,2976,1240,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+637613392,41536,1241,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+637655792,43360,1242,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+637699952,60959,1243,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+637761871,56576,1244,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+637819311,1428502,1246,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+639248678,3264,1248,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+639252742,1729141,1249,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+640985595,1471,1250,None,None,None,None,None,None,None,None,None,0.000,2.719,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+641008474,2976,1252,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+641013338,41536,1253,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+641055834,42752,1254,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+641099546,62367,1255,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+641162841,56864,1256,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+641220665,1432215,1258,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+642653840,3360,1260,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+642658191,1728534,1261,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+644389157,1439,1262,None,None,None,None,None,None,None,None,None,0.000,2.780,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+644407461,3200,1264,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+644412101,41503,1265,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+644454532,42816,1266,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+644498340,61471,1267,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+644560707,57376,1268,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+644619011,1430007,1270,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+646050010,3392,1272,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+646054330,1728405,1273,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+647786991,1472,1274,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+647806319,2943,1276,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+647811247,41343,1277,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+647853423,42847,1278,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+647897070,59648,1279,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+647957678,57216,1280,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+648016269,1433783,1282,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+649451108,3232,1284,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+649455204,1728501,1285,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+651185401,1440,1286,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+651208345,2912,1288,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+651213177,41408,1289,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+651255353,42719,1290,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+651299064,62944,1291,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+651363032,56959,1292,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+651420887,1430615,1294,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+652852494,3264,1296,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+652856558,1729461,1297,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+654593443,1472,1298,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+654613091,2944,1300,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+654618115,41568,1301,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+654660643,42783,1302,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+654705026,61408,1303,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+654767426,56608,1304,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+654825026,1430550,1306,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+656256568,3329,1308,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+656260697,1728916,1309,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+657993102,1471,1310,None,None,None,None,None,None,None,None,None,0.000,2.719,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+658011629,2944,1312,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+658016301,41440,1313,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+658058605,43264,1314,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+658102637,61151,1315,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+658165100,56640,1316,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+658222540,1434647,1318,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+659658147,3232,1320,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+659662211,1728821,1321,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+661396856,1472,1322,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+661419543,2913,1324,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+661424375,41440,1325,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+661466647,43008,1326,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+661510519,61632,1327,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+661572983,56799,1328,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+661630678,1433399,1330,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+663065165,3232,1332,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+663069229,1728821,1333,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+664801634,1504,1334,None,None,None,None,None,None,None,None,None,0.000,2.660,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+664820226,2944,1336,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+664824834,41344,1337,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+664867074,43295,1338,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+664911233,61504,1339,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+664973569,56063,1340,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+665030497,1428886,1342,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+666460439,3264,1344,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+666464503,1728949,1345,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+668201292,1472,1346,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+668219148,2944,1348,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+668223660,41536,1349,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+668266123,42688,1350,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+668309675,60096,1351,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+668370731,57440,1352,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+668429067,1433174,1354,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+669863074,3423,1356,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+669867425,1729781,1357,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+671605046,1472,1358,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+671627222,3104,1360,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+671631862,41472,1361,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+671674102,42752,1362,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+671717718,61119,1363,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+671779701,57248,1364,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+671837941,1429334,1366,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+673268267,3265,1368,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+673272332,1728596,1369,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+675002657,1471,1370,None,None,None,None,None,None,None,None,None,0.000,2.719,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+675020768,3008,1372,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+675026016,41376,1373,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+675068320,43040,1374,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+675112320,60415,1375,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+675173727,56704,1376,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+675231295,1432439,1378,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+676664662,3232,1380,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+676668726,1729845,1381,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+678406411,1472,1382,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+678424842,2944,1384,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+678429323,41503,1385,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+678471690,43616,1386,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+678516170,61151,1387,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+678578250,56511,1388,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+678635721,1430743,1390,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+680067328,3232,1392,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+680071392,1728885,1393,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+681808117,1504,1394,None,None,None,None,None,None,None,None,None,0.000,2.660,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+681830101,2944,1396,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+681835125,41375,1397,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+681877333,42879,1398,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+681921012,60608,1399,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+681983188,57279,1400,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+682041396,1432086,1402,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+683474570,3232,1404,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+683478634,1728949,1405,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+685208831,1472,1406,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+685227135,2944,1408,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+685231711,41440,1409,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+685274079,42879,1410,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+685317918,61824,1411,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+685380702,56384,1412,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+685438046,1429910,1414,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+686868852,3232,1416,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+686872948,1729461,1417,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+688603401,1473,1418,None,None,None,None,None,None,None,None,None,0.000,2.716,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+688621513,3072,1420,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+688626377,41344,1421,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+688668809,42880,1422,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+688712617,60383,1423,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+688773992,56416,1424,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+688831304,1435030,1426,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+690267423,3392,1428,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+690271743,1729013,1429,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+692004852,1471,1430,None,None,None,None,None,None,None,None,None,0.000,2.719,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+692026579,3040,1432,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+692031507,41408,1433,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+692073875,42944,1434,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+692117619,60191,1435,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+692178802,56832,1436,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+692236562,1433271,1438,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+693670857,3232,1440,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+693674921,1729269,1441,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+695405790,1472,1442,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+695424094,2944,1444,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+695429534,41472,1445,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+695471933,42688,1446,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+695515485,61536,1447,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+695577980,56928,1448,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+695636060,1431159,1450,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+697068179,3232,1452,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+697072243,1729173,1453,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+698807432,1472,1454,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+698825480,2944,1456,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+698830760,41407,1457,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+698873192,42815,1458,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+698916999,60960,1459,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+698978759,56511,1460,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+699036199,1433302,1462,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+700470429,3232,1464,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+700474493,1729013,1465,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+702204370,1472,1466,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+702225970,2944,1468,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+702230578,41440,1469,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+702272850,42848,1470,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+702316561,62336,1471,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+702379889,56064,1472,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+702436849,1436054,1474,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+703873832,3231,1476,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+703877895,1728981,1477,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+705609629,1439,1478,None,None,None,None,None,None,None,None,None,0.000,2.780,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+705628284,2944,1480,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+705632892,41440,1481,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+705675132,43040,1482,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+705718972,61343,1483,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+705781211,57728,1484,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+705839867,1429303,1486,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+707270098,3424,1488,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+707274418,1729045,1489,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+709009479,1472,1490,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+709027751,3039,1492,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+709032295,41503,1493,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+709074854,42560,1494,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+709118214,63104,1495,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+709182213,56064,1496,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+709239109,1429783,1498,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+710670396,3264,1500,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+710674492,1728533,1501,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+712404529,1472,1502,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+712427857,2944,1504,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+712432881,41311,1505,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+712475056,43200,1506,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+712519024,60672,1507,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+712580496,56736,1508,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+712638095,1434135,1510,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+714073094,3232,1512,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+714077158,1728853,1513,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+715809627,1472,1514,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+715827803,2912,1516,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+715833211,41440,1517,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+715875483,42783,1518,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+715919194,60960,1519,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+715980954,57024,1520,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+716039130,1431479,1522,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+717471792,3296,1524,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+717476113,1728501,1525,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+719211525,1472,1526,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+719229765,2944,1528,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+719234981,41440,1529,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+719277349,43296,1530,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+719321605,60575,1531,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+719383108,56768,1532,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+719440868,1432150,1534,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+720873979,3231,1536,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+720878043,1729941,1537,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+722610992,1440,1538,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+722632015,2944,1540,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+722636943,41408,1541,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+722679343,43872,1542,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+722724143,60416,1543,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+722785455,57055,1544,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+722843502,1430039,1546,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+724274565,3232,1548,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+724278629,1728885,1549,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+726014938,1472,1550,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+726038777,2944,1552,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+726043706,41407,1553,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+726085977,42752,1554,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+726129689,61536,1555,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+726192248,56512,1556,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+726249656,1432663,1558,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+727683375,3264,1560,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+727687471,1728565,1561,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+729419716,1472,1562,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+729438372,2944,1564,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+729443204,41375,1565,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+729485507,42944,1566,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+729529251,59712,1567,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+729589827,56575,1568,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+729647266,1428983,1570,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+731077273,3296,1572,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+731081433,1728725,1573,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+732814990,1440,1574,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+732836974,2912,1576,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+732841774,41376,1577,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+732883950,43263,1578,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+732928078,61919,1579,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+732991021,56640,1580,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+733048653,1426390,1582,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+734476131,3233,1584,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+734480195,1728693,1585,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+736211864,1472,1586,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+737330993,2432,1595,None,None,None,None,None,None,None,None,None,0.010,4282.893,Pageable,Device,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy HtoD]
+737344433,3232,1596,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+737351377,44672,1597,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+737396945,43168,1598,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+737441232,61472,1599,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+737503696,56064,1600,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+737560624,1407543,1603,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+738969127,3552,1605,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+738973447,1729653,1606,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+740704187,1504,1607,None,None,None,None,None,None,None,None,None,0.000,2.660,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+740761403,66080,1609,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+740833435,55744,1610,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+740894394,3264,1611,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+740903130,1743253,1612,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+742649711,1472,1613,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+742674191,3360,1616,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+742679471,42016,1617,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+742722319,43199,1618,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+742766286,62304,1619,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+742829454,56032,1620,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+742886350,1409526,1622,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+744296932,3232,1624,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+744300997,1729268,1625,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+746038105,1441,1626,None,None,None,None,None,None,None,None,None,0.000,2.776,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+746056825,67232,1628,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+746124857,57631,1629,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+746183321,3487,1630,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+746187704,1741717,1631,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+747930509,1440,1632,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+747963917,3104,1638,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+747967853,41408,1639,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+748010093,43199,1640,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+748054284,59232,1641,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+748114508,54784,1642,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+748170124,1404567,1644,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+749575651,3296,1646,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+749579971,1729429,1647,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+751316792,1439,1648,None,None,None,None,None,None,None,None,None,0.000,2.780,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+751339223,63744,1650,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+751403767,56672,1651,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+751461303,3168,1652,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+751465431,1741460,1653,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+753210859,1569,1654,None,None,None,None,None,None,None,None,None,0.000,2.549,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+753230507,2944,1656,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+753235499,41376,1657,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+753277835,43072,1658,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+753321707,59967,1659,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+753382634,55104,1660,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+753438570,1404951,1662,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+754844417,3232,1664,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+754848481,1728757,1665,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+756578902,1440,1666,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+756597686,66463,1668,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+756665013,57184,1669,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+756723157,3200,1670,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+756727253,1741301,1671,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+758471434,1472,1672,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+758489386,2944,1674,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+758494378,41407,1675,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+758536617,43040,1676,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+758580649,59008,1677,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+758640553,54975,1678,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+758696360,1401079,1680,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+760098431,3200,1682,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+760102495,1728949,1683,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+761835252,1440,1684,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+761856564,65567,1686,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+761922996,55935,1687,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+761979923,3168,1688,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+761984051,1740917,1689,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+763732712,1440,1690,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+763750920,2944,1692,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+763755400,41663,1693,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+763798088,43328,1694,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+763842279,59808,1695,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+763903015,55007,1696,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+763958886,1403544,1698,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+765363389,3361,1700,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+765367710,1729172,1701,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+767104722,1472,1702,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+767123506,66624,1704,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+767190994,57600,1705,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+767249394,3167,1706,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+767253553,1743093,1707,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+769003206,1440,1708,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+769020742,3040,1710,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+769025350,41408,1711,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+769067590,43263,1712,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+769111622,60255,1713,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+769172709,54880,1714,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+769228421,1398295,1716,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+770627644,3200,1718,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+770631708,1729525,1719,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+772369073,1472,1720,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+772391121,65791,1722,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+772457936,56320,1723,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+772515248,3232,1724,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+772519376,1741044,1725,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+774264516,1441,1726,None,None,None,None,None,None,None,None,None,0.000,2.776,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+774283237,2975,1728,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+774287972,41312,1729,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+774330084,43648,1730,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+774374564,59808,1731,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+774435364,55071,1732,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+774491299,1405047,1734,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+775897274,3264,1736,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+775901370,1729045,1737,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+777634447,1472,1738,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+777652687,66527,1740,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+777720078,56576,1741,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+777777486,3296,1742,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+777781614,1740629,1743,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+779526787,2816,1744,None,None,None,None,None,None,None,None,None,0.000,1.420,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+779546530,2977,1746,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+779552130,41376,1747,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+779594339,43071,1748,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+779638306,62336,1749,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+779701858,55071,1750,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+779757793,1397911,1752,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+781156536,3552,1754,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+781160856,1728117,1755,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+782893677,1472,1756,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+782915629,65504,1758,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+782982029,56959,1759,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+783039948,3168,1760,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+783044108,1742997,1761,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+784788129,1440,1762,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+784805985,2944,1764,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+784810497,41440,1765,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+784852897,42944,1766,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+784896704,60896,1767,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+784958432,55680,1768,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+785014976,1401399,1770,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+786417239,3264,1772,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+786421335,1728341,1773,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+788150924,1439,1774,None,None,None,None,None,None,None,None,None,0.000,2.780,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+788170155,64224,1776,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+788235371,56800,1777,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+788293131,3200,1778,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+788297290,1740822,1779,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+790045248,1439,1780,None,None,None,None,None,None,None,None,None,0.000,2.780,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+790063263,3072,1782,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+790067743,41504,1783,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+790110175,42720,1784,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+790153823,59871,1785,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+790214590,55520,1786,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+790271038,1403991,1788,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+791675957,3264,1790,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+791680021,1729237,1791,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+793412842,1472,1792,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+793435306,65759,1794,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+793502057,55936,1795,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+793558953,3200,1796,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+793563113,1741045,1797,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+795306526,1471,1798,None,None,None,None,None,None,None,None,None,0.000,2.719,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+795324862,3040,1800,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+795329406,41375,1801,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+795371773,43392,1802,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+795416029,60383,1803,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+795477212,55168,1804,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+795533212,1402775,1806,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+796937043,3232,1808,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+796941107,1728725,1809,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+798670696,1472,1810,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+798689000,66112,1812,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+798756040,55615,1813,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+798812551,3200,1814,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+798816615,1743381,1815,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+800560700,1440,1816,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+800578236,2944,1818,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+800583068,41440,1819,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+800625468,42815,1820,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+800669211,58432,1821,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+800728443,55040,1822,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+800784347,1401526,1824,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+802186962,3359,1826,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+802191282,1728948,1827,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+803921447,1440,1828,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+803942598,65696,1830,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+804009286,55648,1831,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+804065766,3200,1832,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+804069926,1741524,1833,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+805813723,1440,1834,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+805832186,2944,1836,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+805836410,41376,1837,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+805878714,42848,1838,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+805922554,59423,1839,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+805982873,55232,1840,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+806038969,1402199,1842,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+807442224,3264,1844,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+807446384,1728469,1845,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+809178565,1440,1846,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+809197061,65887,1848,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+809263780,56800,1849,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+809321476,3168,1850,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+809325636,1741621,1851,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+811069913,1440,1852,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+811088408,3105,1854,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+811093208,41472,1855,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+811135640,42912,1856,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+811179448,59135,1857,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+811239416,54975,1858,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+811295319,1403063,1860,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+812699374,3328,1862,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+812703694,1729397,1863,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+814435459,1440,1864,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+814457827,66560,1866,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+814525251,57055,1867,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+814583170,3360,1868,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+814587298,1740469,1869,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+816331159,1472,1870,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+816349143,2944,1872,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+816354167,41568,1873,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+816396567,42847,1874,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+816440278,60480,1875,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+816501622,54816,1876,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+816557429,1402584,1878,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+817961101,3231,1880,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+817965165,1729076,1881,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+819695777,1473,1882,None,None,None,None,None,None,None,None,None,0.000,2.716,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+819713761,65408,1884,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+819780129,56224,1885,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+819837312,3169,1886,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+819841441,1741237,1887,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+821587317,1440,1888,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+821608309,2976,1890,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+821613237,41504,1891,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+821655605,42816,1892,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+821699189,59615,1893,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+821759764,54944,1894,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+821815572,1403575,1896,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+823220043,3232,1898,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+823224107,1729141,1899,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+824957280,1472,1900,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+824975776,65343,1902,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+825041919,56544,1903,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+825099359,3168,1904,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+825103519,1741556,1905,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+826851667,1473,1906,None,None,None,None,None,None,None,None,None,0.000,2.716,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+826868884,2944,1908,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+826873332,41535,1909,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+826915923,42816,1910,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+826959763,60608,1911,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+827021267,55007,1912,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+827077170,1400119,1914,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+828478345,3360,1916,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+828482633,1728693,1917,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+830212478,1440,1918,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+830231038,65824,1920,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+830297629,56608,1921,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+830355197,3168,1922,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+830359325,1741685,1923,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+832108850,1472,1924,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+832129618,2944,1926,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+832134450,41567,1927,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+832176849,42848,1928,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+832220561,59264,1929,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+832280785,55199,1930,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+832337136,1403576,1932,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+833741608,3231,1934,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+833745672,1728212,1935,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+835476765,1471,1936,None,None,None,None,None,None,None,None,None,0.000,2.719,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+835495548,65472,1938,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+835561948,55519,1939,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+835618267,3200,1940,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+835622363,1743478,1941,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+837370128,1472,1942,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+837387632,2944,1944,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+837392720,41472,1945,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+837434992,42944,1946,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+837478896,59871,1947,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+837539599,54976,1948,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+837595535,1404343,1950,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+839000966,3232,1952,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+839005030,1729461,1953,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+840740091,1440,1954,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+840758587,66079,1956,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+840825562,55616,1957,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+840882202,3168,1958,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+840886330,1741077,1959,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+842629359,1440,1960,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+842650158,2976,1962,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+842654926,41472,1963,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+842697198,42816,1964,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+842740910,58656,1965,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+842800461,54912,1966,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+842856301,1401047,1968,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+844258372,3232,1970,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+844262436,1728693,1971,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+845992953,1440,1972,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+846011225,65727,1974,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+846077752,56608,1975,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+846135416,3168,1976,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+846139544,1743253,1977,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+847890637,1440,1978,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+847908173,3296,1980,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+847912685,41504,1981,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+847955308,42912,1982,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+847999084,59648,1983,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+848059596,54911,1984,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+848115499,1400632,1986,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+849517123,3263,1988,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+849521186,1729590,1989,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+851251447,1440,1990,None,None,None,None,None,None,None,None,None,0.000,2.778,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+851269591,66016,1992,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+851336503,56448,1993,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+851393782,3200,1994,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+851397911,1741076,1995,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+853142379,1472,1996,None,None,None,None,None,None,None,None,None,0.000,2.717,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+853165579,2944,1998,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+853170603,41536,1999,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+853213099,42944,2000,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+853257035,59039,2001,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+853317034,55392,2002,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+853373322,1402263,2004,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+854776481,3264,2006,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+854780577,1728405,2007,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+856510678,1439,2008,None,None,None,None,None,None,None,None,None,0.000,2.780,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+856530165,65440,2010,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+856596437,56288,2011,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+856653525,3168,2012,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+856657653,1740757,2013,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+858400585,1473,2014,None,None,None,None,None,None,None,None,None,0.000,2.716,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+858419337,2944,2016,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+858429129,41760,2017,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+858471849,42976,2018,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+858515721,60095,2019,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+858576744,55200,2020,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+858632904,1389591,2022,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+860023583,3168,2024,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+860027647,1727605,2025,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+861762676,1728,2026,None,None,None,None,None,None,None,None,None,0.000,2.315,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+861785172,65023,2028,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+861851059,55456,2029,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+861907315,3104,2030,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+861911187,1723861,2031,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+863636616,1408,2032,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+863654984,2880,2034,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+863659368,41312,2035,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+863701416,43167,2036,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+863745511,58656,2037,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+863805063,54847,2038,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+863860614,1363320,2040,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+865224798,3008,2042,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+865228542,1574998,2043,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+866808884,1376,2044,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+866826515,62208,2046,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+866889651,55104,2047,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+866945491,2976,2048,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+866949331,1584278,2049,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+868539464,1377,2050,None,None,None,None,None,None,None,None,None,0.000,2.905,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+868560904,2848,2052,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+868565896,41312,2053,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+868608040,43072,2054,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+868651848,58464,2055,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+868711208,55455,2056,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+868767495,1366999,2058,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+870135486,3008,2060,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+870139230,1574742,2061,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+871715636,1408,2062,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+871736692,61792,2064,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+871799316,53983,2065,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+871854195,3104,2066,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+871858099,1585302,2067,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+873449481,1376,2068,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+873467273,2784,2070,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+873471881,41088,2071,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+873513705,42432,2072,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+873556968,58400,2073,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+873616104,55200,2074,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+873672199,1367992,2076,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+875041023,3008,2078,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+875044927,1572822,2079,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+876620565,1376,2080,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+876638837,61951,2082,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+876701620,53664,2083,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+876756052,2976,2084,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+876759764,1587094,2085,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+878352362,1408,2086,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+878369897,2752,2088,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+878375018,41119,2089,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+878416969,42976,2090,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+878460713,57824,2091,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+878519337,54911,2092,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+878574984,1360151,2094,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+879935968,3040,2096,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+879939712,1574133,2097,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+881521622,1408,2098,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+881544757,62144,2100,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+881607605,54687,2101,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+881663220,2945,2102,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+881667028,1583414,2103,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+883258314,1376,2104,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+883279050,2752,2106,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+883284522,40960,2107,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+883326218,42592,2108,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+883369641,59840,2109,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+883430313,55008,2110,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+883486121,1368727,2112,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+884855712,3136,2114,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+884859584,1563222,2115,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+886425302,1376,2116,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+886443766,62079,2118,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+886506678,54719,2119,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+886562197,3008,2120,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+886565973,1576694,2121,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+888148939,1376,2122,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+888166091,2752,2124,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+888170667,41247,2125,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+888212714,42528,2126,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+888255946,59136,2127,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+888315946,55135,2128,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+888371785,1367992,2130,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+889740673,3040,2132,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+889744417,1563638,2133,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+891309751,1376,2134,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+891327575,61823,2136,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+891390166,54464,2137,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+891445398,2976,2138,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+891449206,1575190,2139,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+893025196,1376,2140,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+893045836,2784,2142,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+893050572,41023,2143,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+893092395,42272,2144,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+893135467,58240,2145,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+893194507,55103,2146,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+893250282,1369943,2148,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+894621121,3200,2150,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+894625090,1562677,2151,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+896188567,1376,2152,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+896206647,62048,2154,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+896269463,53888,2155,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+896324182,2944,2156,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+896327959,1574709,2157,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+897908589,1375,2158,None,None,None,None,None,None,None,None,None,0.000,2.909,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+897926092,2752,2160,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+897931244,40960,2161,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+897973004,42464,2162,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+898016172,60480,2163,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+898077515,55648,2164,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+898133899,1371575,2166,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+899506274,3008,2168,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+899509986,1563478,2169,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+901078904,1376,2170,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+901097112,62592,2172,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+901160440,54815,2173,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+901216119,2976,2174,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+901219927,1576886,2175,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+902803309,1376,2176,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+902851117,2752,2185,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+902856365,40991,2186,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+902898124,42656,2187,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+902941580,59008,2188,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+903001420,55136,2189,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+903057387,1369623,2191,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+904428323,3008,2193,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+904432035,1563701,2194,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+906000184,1377,2195,None,None,None,None,None,None,None,None,None,0.000,2.905,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+906018936,62016,2197,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+906081688,53983,2198,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+906136440,2976,2199,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+906140248,1574005,2200,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+907720493,1377,2201,None,None,None,None,None,None,None,None,None,0.000,2.905,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+907742958,2752,2204,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+907746541,41088,2205,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+907788365,42592,2206,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+907831725,58431,2207,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+907891052,55168,2208,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+907946924,1362072,2210,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+909309763,3008,2212,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+909313507,1563734,2213,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+910879289,1376,2214,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+910898169,62240,2216,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+910961177,54111,2217,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+911016024,2944,2218,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+911019832,1575382,2219,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+912600846,1664,2220,None,None,None,None,None,None,None,None,None,0.000,2.404,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+912636046,2720,2226,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+912641102,41024,2227,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+912682830,42496,2228,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+912726189,59456,2229,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+912786445,54816,2230,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+912842125,1368087,2232,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+914211076,3040,2234,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+914214820,1564054,2235,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+915786522,1344,2236,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+915805306,62079,2238,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+915868281,54688,2239,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+915923705,3008,2240,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+915927513,1573750,2241,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+917503727,1376,2242,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+917522959,2752,2244,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+917527663,41087,2245,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+917569678,42432,2246,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+917612910,59072,2247,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+917672782,54976,2248,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+917728558,1363158,2250,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+919092516,3265,2252,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+919096645,1563670,2253,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+920662523,1375,2254,None,None,None,None,None,None,None,None,None,0.000,2.909,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+920680730,62048,2256,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+920743578,54144,2257,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+920798490,2976,2258,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+920802298,1573622,2259,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+922383055,1377,2260,None,None,None,None,None,None,None,None,None,0.000,2.905,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+922404303,2913,2262,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+922409103,40992,2263,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+922451023,42912,2264,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+922494799,58911,2265,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+922554478,54880,2266,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+922610062,1368088,2268,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+923979109,3104,2270,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+923983077,1563158,2271,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+925549019,1376,2272,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+925569531,61856,2274,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+925632123,54911,2275,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+925687930,2977,2276,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+925691707,1576341,2277,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+927274672,1376,2278,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+927292016,2752,2280,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+927296528,41216,2281,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+927338608,42656,2282,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+927382064,59583,2283,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+927442543,55360,2284,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+927498607,1368311,2286,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+928867814,3040,2288,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+928871750,1563254,2289,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+930438844,1344,2290,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+930457372,63231,2292,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+930521307,53472,2293,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+930575675,3008,2294,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+930579483,1574486,2295,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+932156049,1376,2296,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+932177425,2720,2298,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+932182161,41055,2299,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+932224080,42656,2300,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+932267664,58944,2301,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+932327984,55263,2302,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+932384143,1368728,2304,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+933753767,3200,2306,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+933757735,1563606,2307,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+935325341,1376,2308,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+935343709,62079,2310,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+935406588,54368,2311,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+935461724,2944,2312,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+935465500,1576822,2313,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+937044370,1632,2314,None,None,None,None,None,None,None,None,None,0.000,2.451,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+937062322,2752,2316,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+937067249,41152,2317,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+937109297,42336,2318,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+937152401,58240,2319,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+937211472,54976,2320,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+937267152,1367767,2322,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+938635912,3167,2324,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+938639848,1562838,2325,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+940208445,1344,2326,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+940227901,61920,2328,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+940290653,53120,2329,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+940344605,2975,2330,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+940348413,1575382,2331,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+941929043,1375,2332,None,None,None,None,None,None,None,None,None,0.000,2.909,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+941946258,2784,2334,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+941950834,41024,2335,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+941992658,42336,2336,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+942036466,58975,2337,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+942096273,55424,2338,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+942152401,1371255,2340,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+943524552,3040,2342,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+943528424,1562870,2343,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+945098334,1344,2344,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+945119838,61664,2346,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+945182302,53247,2347,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+945236477,2976,2348,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+945240285,1574198,2349,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+946820659,1376,2350,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+946838707,2784,2352,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+946843539,41024,2353,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+946885395,42559,2354,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+946928722,58144,2355,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+946987602,55008,2356,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+947043314,1368855,2358,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+948413001,3008,2360,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+948416745,1562902,2361,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+949981503,1376,2362,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+950000799,62527,2364,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+950064190,54656,2365,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+950119870,2976,2366,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+950123678,1573942,2367,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+951705108,1376,2368,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+951723316,2816,2370,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+951728148,41055,2371,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+951770067,42656,2372,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+951813491,59104,2373,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+951873427,55008,2374,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+951929138,1367288,2376,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+953297226,3167,2378,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+953301193,1563159,2379,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+954870271,1377,2380,None,None,None,None,None,None,None,None,None,0.000,2.905,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+954891295,62400,2382,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+954954463,53535,2383,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+955008767,3040,2384,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+955012575,1574262,2385,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+956591380,1376,2386,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+956609940,2752,2388,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+956615060,41248,2389,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+956657044,42336,2390,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+956700180,58015,2391,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+956759123,55072,2392,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+956815059,1376247,2394,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+958192106,3040,2396,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+958195850,1563126,2397,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+959764992,1344,2398,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+959784704,62048,2400,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+959847488,54399,2401,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+959902687,2976,2402,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+959906495,1575222,2403,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+961482357,1408,2404,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+961500021,2784,2406,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+961504661,41248,2407,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+961546836,43392,2408,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+961591124,57888,2409,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+961649844,54944,2410,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+961705492,1372087,2412,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+963078411,3200,2414,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+963082379,1562774,2415,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+964648385,1408,2416,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+964669249,61375,2418,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+964731360,53664,2419,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+964785952,3136,2420,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+964789984,1574550,2421,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+966366422,1376,2422,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+966384918,2784,2424,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+966389813,41088,2425,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+966431701,42912,2426,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+966475477,58336,2427,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+966534613,55103,2428,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+966590420,1374328,2430,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+967965676,3136,2432,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+967969612,1563382,2433,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+969535938,1375,2434,None,None,None,None,None,None,None,None,None,0.000,2.909,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+969558369,62080,2436,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+969621185,54624,2437,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+969676641,2976,2438,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+969680448,1574647,2439,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+971257014,1377,2440,None,None,None,None,None,None,None,None,None,0.000,2.905,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+971274678,2752,2442,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+971279318,41088,2443,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+971321238,42464,2444,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+971364534,60095,2445,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+971425397,55232,2446,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+971481333,1370647,2448,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+972852844,3008,2450,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+972856588,1562838,2451,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+974426498,1408,2452,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+974447234,61952,2454,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+974510018,54399,2455,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+974565281,3008,2456,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+974569089,1575542,2457,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+976149879,1376,2458,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+976167927,2784,2460,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+976173111,41088,2461,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+976215127,42591,2462,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+976258518,58112,2463,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+976317526,55360,2464,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+976373590,1371063,2466,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+977745581,3040,2468,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+977749389,1562614,2469,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+979314819,1376,2470,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+979333667,62144,2472,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+979396610,54496,2473,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+979452002,3328,2474,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+979456034,1575158,2475,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+981032280,1376,2476,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+981050008,2784,2478,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+981054584,41184,2479,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+981096599,43168,2480,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+981140471,58656,2481,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+981199959,54847,2482,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+981255670,1368600,2484,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+982625230,3040,2486,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+982628974,1562710,2487,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+984194148,1408,2488,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+984215492,62079,2490,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+984278339,54016,2491,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+984333219,2976,2492,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+984336995,1572822,2493,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+985913657,1408,2494,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+985931320,2752,2496,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+985935960,41088,2497,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+985977784,42560,2498,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+986021176,58431,2499,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+986080503,55680,2500,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+986137015,1364727,2502,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+987502670,3040,2504,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+987506414,1563414,2505,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+989076805,1439,2506,None,None,None,None,None,None,None,None,None,0.000,2.780,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+989095460,62400,2508,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+989158692,54111,2509,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+989213699,3008,2510,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+989217475,1573526,2511,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+990792761,1376,2512,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+990810521,2784,2514,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+990815225,41184,2515,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+990857145,42560,2516,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+990900601,59135,2517,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+990960600,55328,2518,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+991016760,1370647,2520,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+992388239,3104,2522,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+992392175,1562998,2523,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+993962245,1568,2524,None,None,None,None,None,None,None,None,None,0.000,2.551,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+993984453,61568,2526,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+994046884,54272,2527,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+994101924,2944,2528,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+994105700,1575062,2529,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+995682330,1376,2530,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+995700442,2752,2532,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+995705306,41088,2533,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+995747226,42975,2534,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+995790969,58176,2535,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+995850009,55104,2536,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+995906041,1370103,2538,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+997276976,2976,2540,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+997280688,1563158,2541,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+998848742,1376,2542,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+998866725,62144,2544,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+998929701,53952,2545,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+998984485,3040,2546,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+998988293,1574294,2547,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1000570075,1376,2548,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1000588026,2848,2550,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1000593467,41087,2551,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1000635578,42720,2552,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1000679066,59008,2553,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1000739002,54975,2554,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1000794873,1365687,2556,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1002161520,3200,2558,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1002165456,1562423,2559,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1003731142,1377,2560,None,None,None,None,None,None,None,None,None,0.000,2.905,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1003751974,62176,2562,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1003814918,54207,2563,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1003869925,2977,2564,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1003873734,1574134,2565,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1005454524,1375,2566,None,None,None,None,None,None,None,None,None,0.000,2.909,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1005472315,3008,2568,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1005476763,41056,2569,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1005518715,42464,2570,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1005561883,58527,2571,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1005621146,55072,2572,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1005676922,1369207,2574,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1007046993,3008,2576,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1007050737,1562550,2577,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1008616391,1376,2578,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1008635559,61791,2580,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1008698215,53983,2581,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1008753094,2944,2582,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1008756870,1572822,2583,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1010335900,1600,2584,None,None,None,None,None,None,None,None,None,0.000,2.500,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1010355836,2752,2586,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1010365308,40959,2587,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1010407036,42655,2588,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1010450395,59232,2589,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1010510363,55232,2590,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1010566299,1367287,2592,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1011934578,3040,2594,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1011938322,1562422,2595,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1013502888,1376,2596,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1013524135,61856,2598,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1013586919,54112,2599,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1013641863,3136,2600,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1013645895,1574390,2601,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1015222173,1408,2602,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1015240093,2752,2604,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1015244701,41152,2605,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1015286684,42400,2606,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1015329788,59552,2607,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1015390140,55487,2608,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1015446427,1364536,2610,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1016811763,3040,2612,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1016815666,1563159,2613,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1018382441,1536,2614,None,None,None,None,None,None,None,None,None,0.000,2.604,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1018400936,61920,2616,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1018463592,54176,2617,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1018518632,2976,2618,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1018522408,1573749,2619,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1020099678,1408,2620,None,None,None,None,None,None,None,None,None,0.000,2.841,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1020117182,2752,2622,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1020121726,41151,2623,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1020163613,42720,2624,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1020207101,57631,2625,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1020265468,55168,2626,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1020321340,1368920,2628,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1021691123,3072,2630,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1021695091,1562902,2631,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1023263817,1376,2632,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1023284457,61760,2634,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1023347049,54399,2635,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1023402376,3168,2636,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1023406409,1576437,2637,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1024988222,1376,2638,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1025006398,2752,2640,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1025010974,41216,2641,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1025053054,43072,2642,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1025096957,58784,2643,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1025156637,55072,2644,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1025212413,1366135,2646,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1026579508,3040,2648,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1026583252,1547862,2649,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1028133706,1344,2650,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1028152298,60224,2652,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1028213290,53087,2653,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1028267177,2912,2654,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1028270889,1525174,2655,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1029798720,1343,2656,None,None,None,None,None,None,None,None,None,0.000,2.978,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1029816191,2688,2658,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1029821311,40928,2659,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1029863039,42144,2660,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1029906047,57823,2661,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1029964670,55040,2662,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1030020606,1365975,2664,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1031388085,2976,2666,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1031391733,1514742,2667,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1032913931,1344,2668,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1032939595,60704,2670,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1033001099,52992,2671,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1033054827,3040,2672,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1033058731,1525430,2673,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1034586913,1344,2674,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1034605089,2688,2676,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1034609665,41119,2677,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1034651456,42432,2678,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1034694656,59648,2679,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1034755071,56608,2680,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1034812511,1364311,2682,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1036177655,3136,2684,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1036181495,1514774,2685,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1037704173,1344,2686,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1037722157,60543,2688,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1037783500,53216,2689,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1037837548,2912,2690,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1037841260,1526678,2691,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1039374306,1344,2692,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1039391426,2752,2694,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1039395938,40896,2695,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1039437762,42431,2696,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1039480993,60032,2697,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1039541921,55136,2698,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1039597857,1369015,2700,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1040967736,2944,2702,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1040971384,1514998,2703,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1042489070,1344,2704,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1042507758,60448,2706,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1042568974,52575,2707,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1042622253,2912,2708,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1042625965,1526582,2709,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1044160451,1504,2710,None,None,None,None,None,None,None,None,None,0.000,2.660,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1044181379,2688,2712,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1044186307,40896,2713,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1044228035,42400,2714,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1044271139,58143,2715,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1044330082,56192,2716,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1044387170,1368055,2718,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1045756025,2976,2720,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1045759673,1515446,2721,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1047278287,1344,2722,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1047296367,60960,2724,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1047357999,53280,2725,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1047412047,2880,2726,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1047415727,1526262,2727,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1048945317,1376,2728,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1048963525,2688,2730,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1048968100,41216,2731,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1049010084,42432,2732,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1049053252,58048,2733,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1049112164,55455,2734,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1049168515,1368919,2736,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1050538267,3136,2738,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1050542266,1514807,2739,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1052060337,1344,2740,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1052078097,61439,2742,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1052140272,52736,2743,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1052193712,2912,2744,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1052197392,1526102,2745,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1053727622,1344,2746,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1053748198,2688,2748,32,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1053752646,40896,2749,256,64,1,32,8,1,20,0.001,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"row_exp(const double *, int, int, int, int *)"
+1053794277,42720,2750,1024,1,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"col_exp(const double *, int, int, int, int, int *)"
+1053837765,57312,2751,16,256,1,32,8,1,24,0.008,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_rows<(int)4>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+1053895941,55232,2752,2,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"void split_cols<(int)4>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+1053951877,1364151,2754,128,128,1,128,1,1,106,0.017,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,volta_s884gemm_fp16_64x64_ldg8_tn
+1055316956,2944,2756,1,1,1,32,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"fill_int(int *, int, int)"
+1055320572,1514710,2757,32,8192,1,256,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"min_valid(const int *, int, int, const int *, const int *, bool, int *)"
+1056838258,1376,2758,None,None,None,None,None,None,None,None,None,0.000,2.907,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+1056856786,60511,2760,256,1,1,32,32,1,24,0.025,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::row_stats(const double *, int, int, int, int, int *, int *, float *)"
+1056918066,52543,2761,1024,1,1,256,1,1,24,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::col_stats(const double *, int, int, int, int, int *, int *, float *)"
+1056971473,2912,2762,1,1,1,1,1,1,16,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,<unnamed>::fill_flt_max(int *)
+1056975281,1529111,2763,32,8192,1,256,1,1,20,0.000,0.000,None,,None,None,Tesla V100-DGXS-16GB (0),1,7,"<unnamed>::bound_ratio(const float *, int, int, const int *, const int *, const float *, const int *, const int *, const float *, bool, float, int *)"
+1058506375,1344,2764,None,None,None,None,None,None,None,None,None,0.000,2.976,Device,Pageable,Tesla V100-DGXS-16GB (0),1,7,[CUDA memcpy DtoH]
+

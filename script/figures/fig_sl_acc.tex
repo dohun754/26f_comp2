@@ -1,0 +1,26 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\usepackage[eulergreek]{sansmath}
+\renewcommand{\familydefault}{\sfdefault}
+\pgfplotsset{every axis/.append style={font=\small\sansmath, tick label style={font=\small\sansmath},
+  legend style={font=\small\sansmath}}}
+\begin{document}
+\sansmath
+\begin{tikzpicture}
+% Error (n = 4096, phi = 1) against the number of INT8 products, as in
+% fig_rep_acc.tex; dotted: cuBLAS DGEMM (data/ext_acc_dgemm.dat).
+\begin{axis}[width=10cm, height=6.4cm, xmode=log, log basis x=2, xmin=7, xmax=80,
+  xtick={8,16,32,64}, xticklabels={8,16,32,64}, xlabel={INT8 products per output},
+  ymode=log, ymin=1e-17, ymax=1e-7, ytick={1e-16,1e-14,1e-12,1e-10,1e-8},
+  ylabel={max error / $(|A||B|)$}, legend cell align=left,
+  legend style={at={(0.5,-0.3)}, anchor=north}, legend columns=3]
+\addplot[cV5] table[x=N, y=max_ab] {data/step10_acc_v5_phi1.dat};
+\addplot[cV4] table[x=products, y=max_ab] {data/ext_acc_ours8_phi1.dat};
+\addplot[cG8] table[x=products, y=max_ab] {data/ext_acc_g8f_phi1.dat};
+\addplot[cOZH] table[x=products, y=max_ab] {data/ext_acc_oz_h_phi1.dat};
+\addplot[cDG, mark=none, densely dotted, domain=7:80] {3.742e-15};
+\legend{{Fused-CRT (ours, $N$)}, {Fused-8 (ours, $S$)}, {GEMMul8 ($N$)}, {ozIMMU-H ($S$)},
+  cuBLAS DGEMM}
+\end{axis}
+\end{tikzpicture}
+\end{document}

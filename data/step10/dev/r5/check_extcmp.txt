@@ -1,0 +1,25 @@
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+# ozimmu orig, gemmul8 on
+PASS v4:9 gemm 300x200x700                                      err=4.955e-17 tol=1.0e-14
+PASS v4:9 gemm 1000x777x555                                     err=8.353e-17 tol=1.0e-14
+PASS v4:9 gemm 256x192x4000                                     err=2.150e-17 tol=1.0e-14
+PASS v4:9 gemm B^T, beta 1 vs cuBLAS                            err=2.605e-15 tol=1.0e-12
+PASS v4:9 cholesky n=2000 backward error                        err=1.657e-16 tol=1.0e-14
+PASS v5:14 gemm 300x200x700                                     err=1.801e-15 tol=1.0e-14
+PASS v5:14 gemm 1000x777x555                                    err=1.739e-15 tol=1.0e-14
+PASS v5:14 gemm 256x192x4000                                    err=1.242e-15 tol=1.0e-14
+PASS v5:14 gemm B^T, beta 1 vs cuBLAS                           err=2.759e-15 tol=1.0e-12
+PASS v5:14 cholesky n=2000 backward error                       err=5.160e-16 tol=1.0e-14
+PASS v5:auto gemm 300x200x700                                   err=1.150e-16 tol=1.0e-14
+PASS v5:auto gemm 1000x777x555                                  err=1.435e-16 tol=1.0e-14
+PASS v5:auto gemm 256x192x4000                                  err=6.282e-17 tol=1.0e-14
+PASS v5:auto gemm B^T, beta 1 vs cuBLAS                         err=2.605e-15 tol=1.0e-12
+PASS v5:auto cholesky n=2000 backward error                     err=1.705e-16 tol=1.0e-14
+PASS gemmul8f:16 gemm 300x200x700                               err=5.590e-17 tol=1.0e-14
+PASS gemmul8f:16 gemm 1000x777x555                              err=1.109e-16 tol=1.0e-14
+PASS gemmul8f:16 gemm 256x192x4000                              err=2.245e-17 tol=1.0e-14
+PASS gemmul8f:16 gemm B^T, beta 1 vs cuBLAS                     err=2.605e-15 tol=1.0e-12
+PASS gemmul8f:16 syrk lower vs cuBLAS                           err=6.373e-16 tol=1.0e-12
+PASS gemmul8f:16 trsm right lower T vs cuBLAS                   err=0.000e+00 tol=1.0e-10
+PASS gemmul8f:16 cholesky n=2000 backward error                 err=1.663e-16 tol=1.0e-14
+# 0 failure(s)

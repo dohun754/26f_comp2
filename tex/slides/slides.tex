@@ -1,0 +1,235 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tikz}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\graphicspath{{../../docs/figures/}{figures/}}
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=-1\fi  % keeps local file paths of the figures out of the PDF
+
+\title{FP64 GEMM on INT8 Tensor Cores}
+\subtitle{Fused Ozaki-scheme kernels for a consumer GPU (TITAN RTX)}
+\author{Dohun Lee}
+\institute{Computing for Data Science 2, Fall 2026}
+\date{December 7, 2026}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+% ==========================================================================
+\begin{frame}{FP64 is the weak spot of this GPU}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\textbf{Class server node}\par\medskip
+\small
+\begin{tabular}{lr}
+\toprule
+cuBLAS DGEMM (FP64) & 0.54 TFLOPS \\
+INT8 Tensor Core GEMM & 162 TOPS \\
+CPU, 32 cores (OpenBLAS) & 0.75 TFLOPS \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{itemize}
+\item INT8 is about 300$\times$ faster than FP64
+\item The GPU is slower in FP64 than its host CPU
+\end{itemize}
+\end{column}
+\begin{column}{0.46\textwidth}
+\textbf{FP64 from exact low-precision products}
+\begin{itemize}
+\item Ozaki scheme [4] on FP16 [3] and INT8 [5,6] units; FP32 on FP16 [2]
+\item cuBLAS emulation [1] needs sm\_80 or newer: not this GPU (sm\_75)
+\item Open-source libraries on cuBLAS INT8 GEMM do run here: ozIMMU [5,6], GEMMul8 [7,8]
+\end{itemize}
+\end{column}
+\end{columns}
+\bigskip
+\begin{block}{Question}
+Can kernels written for this GPU beat these libraries of the same algorithms,
+at DGEMM accuracy, and inside a real solver?
+\end{block}
+\end{frame}
+
+% ==========================================================================
+\begin{frame}{Two Ozaki schemes: FP64 from exact INT8 products}
+\begin{columns}[T]
+\begin{column}{0.47\textwidth}
+\textbf{Scheme I: slices} [4,5]\par\smallskip
+\small
+Scale each row, cut into $S$ INT8 digits:
+\[ 2^{-e_i}a_{ij} \approx \sum_{s=1}^{S} 2^{2-8s} a^{(s)}_{ij} \]
+\begin{minipage}{0.4\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.2]
+\foreach \s in {1,...,8} \foreach \t in {1,...,8} {
+  \pgfmathtruncatemacro{\l}{\s+\t}
+  \ifnum\l<10
+    \pgfmathtruncatemacro{\c}{90-10*(\l-2)}
+    \fill[green!50!black!\c!white] (\t-1,-\s) rectangle ++(1,1);
+  \fi
+  \draw[gray!60] (\t-1,-\s) rectangle ++(1,1);
+}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{0.56\linewidth}
+$S(S+1)/2$ INT8\\ products ($S=8$: 36)
+\end{minipage}
+\end{column}
+\begin{column}{0.45\textwidth}
+\textbf{Scheme II: moduli} [7,8]\par\smallskip
+\small
+Scale rows to integers $A'$, $B'$; residues modulo $N$ coprime $p_q\le256$ fit INT8:
+\[ A'B' = M\cdot\mathrm{cen}\Big(\sum_{q=1}^{N} w_q\,\big(A^{(q)}B^{(q)} \bmod p_q\big)\Big) \]
+$N$ INT8 products ($N=14$), then a Chinese-remainder reconstruction per output
+\end{column}
+\end{columns}
+\bigskip
+\centering\small
+Products are exact in INT32; the only errors are the dropped digits and the final rounding
+\end{frame}
+
+% ==========================================================================
+\begin{frame}{One fused kernel per scheme}
+\begin{columns}[T]
+\begin{column}{0.48\textwidth}
+\textbf{Existing libraries}: one cuBLAS INT8 GEMM per product, then separate passes over $C$
+\par\medskip
+\small
+\begin{tabular}{lr}
+\toprule
+time outside the product kernels & \\
+($m=n=8192$, $k=512$) & \\
+\midrule
+ozIMMU & 72\% \\
+ozIMMU-H & 35\% \\
+GEMMul8 & 48\% \\
+\textbf{Fused-8 (ours, scheme I)} & \textbf{2\%} \\
+\textbf{Fused-CRT (ours, scheme II)} & \textbf{8\%} \\
+\bottomrule
+\end{tabular}
+\end{column}
+\begin{column}{0.48\textwidth}
+\textbf{Ours}: one \texttt{mma.sync} kernel, nothing written back but $C$
+\begin{itemize}
+\item \textbf{Fused-8} (scheme I): all slice pairs of a tile in registers; levels summed exactly in integers
+\item \textbf{Fused-CRT} (scheme II): per modulus, reduce mod $p$ and add into a 96-bit fraction; rounded only at the end
+\item Automatic $S$ or $N$ per call: error bound $\le$ DGEMM bound, from one FP16 GEMM; \textbf{Hybrid} also picks the scheme
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==========================================================================
+\begin{frame}{Against the existing libraries, at equal accuracy}
+\begin{columns}[c]
+\begin{column}{0.62\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_sl_cmp.pdf}
+\end{column}
+\begin{column}{0.36\textwidth}
+\small
+\textbf{Fused-8} (scheme I): 1.2--1.7$\times$ every ozIMMU variant
+\par\medskip
+\textbf{Fused-CRT} / GEMMul8:\\
+1.96$\times$ at $k=256$\\
+1.54$\times$ at $k=512$\\
+0.65$\times$ at $k=8192$
+\par\medskip
+Large $k$: cuBLAS INT8 runs at 150--162 TOPS, a Fused-CRT call reaches 84
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==========================================================================
+\begin{frame}{Accuracy: DGEMM level with 14 moduli or 36 slice pairs}
+\begin{columns}[c]
+\begin{column}{0.58\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_sl_acc.pdf}
+\par\smallskip
+{\footnotesize $n=4096$, $\phi=1$; inputs $(U-0.5)\,e^{\phi Z}$, $Z$ normal}
+\end{column}
+\begin{column}{0.4\textwidth}
+\small
+Smallest $S$ or $N$ at the error of cuBLAS DGEMM\par\smallskip
+\begin{tabular}{lcccc}
+\toprule
+$\phi$ & 0.5 & 1 & 2 & 4 \\
+\midrule
+Fused-8 $S$ & 8 & 8 & 9 & 11 \\
+ozIMMU-H $S$ & 8 & 9 & 10 & 12 \\
+ozIMMU $S$ & 9 & 9 & 11 & 13 \\
+$N$ (both) & 14 & 14 & 16 & -- \\
+\bottomrule
+\end{tabular}
+\par\medskip
+Automatic choice: the error \emph{bound} always met; actual error up to 2.5$\times$ ($S$) or 13$\times$ ($N$) that of DGEMM
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==========================================================================
+\begin{frame}{Application: blocked Cholesky, 5.4$\times$ cuSOLVER}
+\begin{columns}[c]
+\begin{column}{0.58\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fig_sl_chol.pdf}
+\end{column}
+\begin{column}{0.4\textwidth}
+\small
+Per block column ($n_b=512$): diagonal block in FP64; panel and trailing update emulated; Hybrid chooses scheme and $N$ per update
+\par\medskip
+Updates have $k=512$: our fused kernels win
+\par\medskip
+1.54$\times$ faster than with GEMMul8 updates (1.28$\times$ with the same panel)
+\par\medskip
+Backward error ($n=8192$): $1.1\times10^{-15}$ (Hybrid), $5.3\times10^{-16}$ (Fused-8); cuSOLVER $3.4\times10^{-16}$
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==========================================================================
+\begin{frame}{Limits and conclusion}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\textbf{Limits}
+\begin{itemize}
+\item Large $k$: GEMMul8 up to 1.7$\times$ faster; four registers per output for the 96-bit reconstruction keep the Fused-CRT tiles small
+\item The guarantee is on the error bound, not on the actual error of DGEMM
+\item Cholesky: diagonal blocks, panel and the choice remain 44\% of the time
+\item No INT8 Tensor Cores (V100): 0.22$\times$ DGEMM, as the model predicts
+\end{itemize}
+\end{column}
+\begin{column}{0.46\textwidth}
+\textbf{Conclusion}
+\begin{itemize}
+\item About 6 TFLOPS: 11$\times$ cuBLAS DGEMM, 8$\times$ the CPU
+\item Faster than every cuBLAS-based library for $k\le1024$, and in Cholesky
+\item The gain comes from fusing what those libraries do in separate passes
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ==========================================================================
+\begin{frame}{References}
+\scriptsize
+\begin{enumerate}
+\item[{[1]}] C.~Brower, J.~Gunnels, G.~Lopez. Unlocking Tensor Core performance with floating point emulation in cuBLAS. NVIDIA Technical Blog, 2025.
+\item[{[2]}] H.~Ootomo, R.~Yokota. Recovering single precision accuracy from Tensor Cores while surpassing the FP32 theoretical peak performance. IJHPCA 36(4), 2022. arXiv:2203.03341.
+\item[{[3]}] D.~Mukunoki, K.~Ozaki, T.~Ogita, T.~Imamura. DGEMM using Tensor Cores, and its accurate and reproducible versions. ISC 2020. PMC7295351.
+\item[{[4]}] K.~Ozaki, T.~Ogita, S.~Oishi, S.~M.~Rump. Error-free transformations of matrix multiplication by using fast routines of matrix multiplication and its applications. Numer.\ Algorithms 59(1), 2012.
+\item[{[5]}] H.~Ootomo, K.~Ozaki, R.~Yokota. DGEMM on integer matrix multiplication unit. IJHPCA 38(4), 2024.
+\item[{[6]}] Y.~Uchino, K.~Ozaki, T.~Imamura. Performance enhancement of the Ozaki scheme on integer matrix multiplication unit. IJHPCA 39(3), 2025.
+\item[{[7]}] K.~Ozaki, Y.~Uchino, T.~Imamura. Ozaki scheme II: A GEMM-oriented emulation of floating-point matrix multiplication using an integer modular technique. arXiv:2504.08009, 2025.
+\item[{[8]}] Y.~Uchino, K.~Ozaki, T.~Imamura. High-performance and power-efficient emulation of matrix multiplication using INT8 matrix engines. SC '25 Workshops, 2025 (GEMMul8).
+\end{enumerate}
+\end{frame}
+
+\end{document}

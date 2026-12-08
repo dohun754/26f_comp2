@@ -1,0 +1,41 @@
+make: Entering directory '<home>/proj/src'
+make: Nothing to be done for 'all'.
+make: Leaving directory '<home>/proj/src'
+make: Entering directory '<home>/proj/src'
+/usr/local/cuda/bin/nvcc -O3 -std=c++20 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -DHAVE_OZIMMU -I<home>/proj/ext/ozimmu/include -DHAVE_GEMMUL8 -I<home>/proj/ext/gemmul8/include -DOZIMMU_FLAVOR=\"orig\" -o ../bin/extcmp_orig extcmp.cu ozimmu_nohook.cu ozaki.cu ozaki_fused.cu ozaki_mod.cu chol.cu testutil.cu \
+  <home>/proj/ext/ozimmu/orig/libozimmu.a <home>/proj/ext/gemmul8/lib/libgemmul8.a -lcublas -lcublasLt -lcusolver -lcuda -ldl
+ozaki.cu(194): warning #128-D: loop is not reachable
+    for (int s = 0; s < S; ++s, q -= (ENC == ENC_U8 ? 8 : 7)) {
+    ^
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" at line 225
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" at line 259
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t, size_t) [with ENC=2]" at line 273
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/usr/local/cuda/bin/nvcc -O3 -std=c++20 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -DHAVE_OZIMMU -I<home>/proj/ext/ozimmu/include -DHAVE_GEMMUL8 -I<home>/proj/ext/gemmul8/include -DOZIMMU_FLAVOR=\"ef\" -o ../bin/extcmp_ef extcmp.cu ozimmu_nohook.cu ozaki.cu ozaki_fused.cu ozaki_mod.cu chol.cu testutil.cu \
+  <home>/proj/ext/ozimmu/ef/libozimmu.a <home>/proj/ext/gemmul8/lib/libgemmul8.a -lcublas -lcublasLt -lcusolver -lcuda -ldl
+ozaki.cu(194): warning #128-D: loop is not reachable
+    for (int s = 0; s < S; ++s, q -= (ENC == ENC_U8 ? 8 : 7)) {
+    ^
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" at line 225
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" at line 259
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t, size_t) [with ENC=2]" at line 273
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/usr/local/cuda/bin/nvcc -O3 -std=c++20 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -DHAVE_OZIMMU -I<home>/proj/ext/ozimmu/include -DHAVE_GEMMUL8 -I<home>/proj/ext/gemmul8/include -DOZIMMU_FLAVOR=\"h\" -o ../bin/extcmp_h extcmp.cu ozimmu_nohook.cu ozaki.cu ozaki_fused.cu ozaki_mod.cu chol.cu testutil.cu \
+  <home>/proj/ext/ozimmu/h/libozimmu.a <home>/proj/ext/gemmul8/lib/libgemmul8.a -lcublas -lcublasLt -lcusolver -lcuda -ldl
+ozaki.cu(194): warning #128-D: loop is not reachable
+    for (int s = 0; s < S; ++s, q -= (ENC == ENC_U8 ? 8 : 7)) {
+    ^
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" at line 225
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" at line 259
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t, size_t) [with ENC=2]" at line 273
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+make: Leaving directory '<home>/proj/src'

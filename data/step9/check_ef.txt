@@ -1,0 +1,32 @@
+# device NVIDIA TITAN RTX sm_75 SMs 72 clock 1770 MHz mem 25.2 GB runtime 13000 cublas 130000
+# ozimmu ef, gemmul8 on
+PASS v4:9 gemm 300x200x700                                      err=4.955e-17 tol=1.0e-14
+PASS v4:9 gemm 1000x777x555                                     err=8.353e-17 tol=1.0e-14
+PASS v4:9 gemm 256x192x4000                                     err=2.150e-17 tol=1.0e-14
+PASS v4:9 gemm B^T, beta 1 vs cuBLAS                            err=2.605e-15 tol=1.0e-12
+PASS v4:9 cholesky n=2000 backward error                        err=1.657e-16 tol=1.0e-14
+PASS ozimmu_ef:10 gemm 300x200x700                              err=1.544e-16 tol=1.0e-14
+PASS ozimmu_ef:10 gemm 1000x777x555                             err=2.040e-16 tol=1.0e-14
+PASS ozimmu_ef:10 gemm 256x192x4000                             err=8.293e-17 tol=1.0e-14
+PASS ozimmu_ef:10 gemm B^T, beta 1 vs cuBLAS                    err=2.605e-15 tol=1.0e-12
+PASS ozimmu_ef:10 cholesky n=2000 backward error                err=1.676e-16 tol=1.0e-14
+PASS ozimmu_ef:auto gemm 300x200x700                            err=4.589e-16 tol=1.0e-14
+PASS ozimmu_ef:auto gemm 1000x777x555                           err=1.979e-15 tol=1.0e-14
+PASS ozimmu_ef:auto gemm 256x192x4000                           err=4.591e-16 tol=1.0e-14
+PASS ozimmu_ef:auto gemm B^T, beta 1 vs cuBLAS                  err=0.000e+00 tol=1.0e-12
+PASS ozimmu_ef:auto cholesky n=2000 backward error              err=2.663e-16 tol=1.0e-14
+PASS gemmul8f:16+trsm gemm 300x200x700                          err=5.590e-17 tol=1.0e-14
+PASS gemmul8f:16+trsm gemm 1000x777x555                         err=1.109e-16 tol=1.0e-14
+PASS gemmul8f:16+trsm gemm 256x192x4000                         err=2.245e-17 tol=1.0e-14
+PASS gemmul8f:16+trsm gemm B^T, beta 1 vs cuBLAS                err=2.605e-15 tol=1.0e-12
+PASS gemmul8f:16+trsm syrk lower vs cuBLAS                      err=6.373e-16 tol=1.0e-12
+PASS gemmul8f:16+trsm trsm right lower T vs cuBLAS              err=0.000e+00 tol=1.0e-10
+PASS gemmul8f:16+trsm cholesky n=2000 backward error            err=1.663e-16 tol=1.0e-14
+PASS gemmul8a:16+trsm gemm 300x200x700                          err=8.792e-17 tol=1.0e-14
+PASS gemmul8a:16+trsm gemm 1000x777x555                         err=1.109e-16 tol=1.0e-14
+PASS gemmul8a:16+trsm gemm 256x192x4000                         err=3.425e-17 tol=1.0e-14
+PASS gemmul8a:16+trsm gemm B^T, beta 1 vs cuBLAS                err=2.605e-15 tol=1.0e-12
+PASS gemmul8a:16+trsm syrk lower vs cuBLAS                      err=6.373e-16 tol=1.0e-12
+PASS gemmul8a:16+trsm trsm right lower T vs cuBLAS              err=0.000e+00 tol=1.0e-10
+PASS gemmul8a:16+trsm cholesky n=2000 backward error            err=1.663e-16 tol=1.0e-14
+# 0 failure(s)

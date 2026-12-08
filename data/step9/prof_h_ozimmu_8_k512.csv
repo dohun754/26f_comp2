@@ -1,0 +1,7 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+65.1,46383654,36,1288434.8,1389703.0,846852,1435207,216878.7,void cutlass::Kernel2<cutlass_75_tensorop_i8816gemm_s8_256x128_tn_align16>(T1::Params)
+26.1,18626814,8,2328351.8,2328284.0,2328108,2328683,219.6,"<unnamed>::accumulate_in_f64_kernel_2(unsigned long, double *, const int *, unsigned long, const double *, const double *, double)"
+4.9,3474225,2,1737112.5,1737112.5,1734761,1739464,3325.5,"<unnamed>::extract_int8_kernel(signed char *, unsigned int, double *, unsigned long, unsigned long, const double *, unsigned long, signed char, signed char, bool)"
+2.6,1884649,1,1884649.0,1884649.0,1884649,1884649,0.0,"<unnamed>::axby_kernel_2(unsigned long, unsigned long, double, const double *, double, double *, unsigned long)"
+1.3,907397,1,907397.0,907397.0,907397,907397,0.0,"void <unnamed>::init_accumulator_buffer_kernel<double>(T1 *, unsigned long)"
+

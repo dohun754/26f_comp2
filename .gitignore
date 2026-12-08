@@ -1,0 +1,12 @@
+bin/
+ext/
+results/
+*.o
+tex/**/*.aux
+tex/**/*.bbl
+tex/**/*.blg
+tex/**/*.log
+tex/**/*.nav
+tex/**/*.out
+tex/**/*.snm
+tex/**/*.toc

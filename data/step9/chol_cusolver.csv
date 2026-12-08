@@ -1,0 +1,7 @@
+method,n,nb,phi,seconds,tflops,potrf_s,trsm_s,probe_s,update_s,smin,smax,fallbacks,info,berr_comp,berr_comp_mean,berr_norm,run
+cusolver,8192,0,0.50,3.618528e-01,0.5064,,,,,,,,0,1.038e-15,2.359e-17,3.400e-16,1
+cusolver,16384,0,0.50,2.799991e+00,0.5236,,,,,,,,0,nan,nan,nan,1
+cusolver,8192,0,0.50,3.718559e-01,0.4928,,,,,,,,0,1.038e-15,2.359e-17,3.400e-16,2
+cusolver,16384,0,0.50,2.843613e+00,0.5155,,,,,,,,0,nan,nan,nan,2
+cusolver,8192,0,0.50,3.697579e-01,0.4956,,,,,,,,0,1.038e-15,2.359e-17,3.400e-16,3
+cusolver,16384,0,0.50,2.817703e+00,0.5203,,,,,,,,0,nan,nan,nan,3

@@ -1,0 +1,32 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.7cm},
+  width=6.4cm, height=5cm]
+\nextgroupplot[title={(a) factorization rate}, xlabel={matrix size $n$},
+  ylabel={TFLOPS ($n^3/3$ per second)}, xmode=log, log basis x=2,
+  xtick={4096,8192,16384}, xticklabels={4096,8192,16384}, ymin=0,
+  legend to name=cholleg, legend columns=2]
+\addplot[cV4] table[x=n,y=tflops] {data/chol_titan_v4_auto_inv.dat};
+\addplot[cV4, densely dashed, mark options={solid, fill=white}] table[x=n,y=tflops] {data/chol_titan_v4_auto.dat};
+\addplot[cDG] table[x=n,y=tflops] {data/chol_titan_native.dat};
+\addplot[cDG, densely dashed, mark options={solid, fill=white}] table[x=n,y=tflops] {data/chol_titan_cusolver.dat};
+\addplot[cCPU] table[x=n,y=tflops] {data/chol_titan_cpu.dat};
+\legend{{blocked: Fused-8 update and panel (automatic $S$)}, {blocked: Fused-8 update (automatic $S$)}, {blocked: cuBLAS DSYRK},
+  {cuSOLVER DPOTRF}, {CPU LAPACK DPOTRF (32 cores)}}
+\nextgroupplot[title={(b) phases at $n=16384$}, ybar stacked, bar width=16pt,
+  ylabel={seconds}, symbolic x coords={native,v4auto,v4autoinv}, xtick=data,
+  xticklabels={native, {Fused-8\\update}, {Fused-8\\update\\+ panel}}, xticklabel style={align=center},
+  ymin=0, enlarge x limits=0.3,
+  legend style={at={(1.03,1)}, anchor=north west}, reverse legend]
+\addplot[fill=gray!60, draw=black] table[x=case,y=potrf] {data/chol_titan_bars.dat};
+\addplot[fill=blue!35, draw=black] table[x=case,y=trsm] {data/chol_titan_bars.dat};
+\addplot[fill=orange!60, draw=black] table[x=case,y=probe] {data/chol_titan_bars.dat};
+\addplot[fill=green!45!black!60, draw=black] table[x=case,y=update] {data/chol_titan_bars.dat};
+\legend{DPOTRF (diagonal), DTRSM (panel), choice of $S$, trailing update}
+\end{groupplot}
+\node at ($(group c1r1.south)!0.5!(group c2r1.south)+(0,-1.9cm)$)
+  {\pgfplotslegendfromname{cholleg}};
+\end{tikzpicture}
+\end{document}

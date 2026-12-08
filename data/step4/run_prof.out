@@ -1,0 +1,12 @@
+make: Entering directory '<home>/proj/src'
+/usr/local/cuda/bin/nvcc -O3 -std=c++17 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -o ../bin/bench_gemm bench_gemm.cu -lcublas
+/usr/local/cuda/bin/nvcc -O3 -std=c++17 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -Xptxas -warn-spills -o ../bin/ozgemm ozgemm.cu ozaki.cu ozaki_fused.cu testutil.cu -lcublas
+ptxas warning : Registers are spilled to local memory in function '_ZN47_GLOBAL__N__887644e6_14_ozaki_fused_cu_575c28de12fused_kernelILi10ELb0EEEvPKaS2_miiPKiS4_iiddPdi', 716 bytes spill stores, 720 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN47_GLOBAL__N__887644e6_14_ozaki_fused_cu_575c28de12fused_kernelILi9ELb0EEEvPKaS2_miiPKiS4_iiddPdi', 388 bytes spill stores, 392 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN47_GLOBAL__N__887644e6_14_ozaki_fused_cu_575c28de12fused_kernelILi8ELb1EEEvPKaS2_miiPKiS4_iiddPdi', 140 bytes spill stores, 144 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN47_GLOBAL__N__887644e6_14_ozaki_fused_cu_575c28de12fused_kernelILi7ELb1EEEvPKaS2_miiPKiS4_iiddPdi', 40 bytes spill stores, 48 bytes spill loads
+make: Leaving directory '<home>/proj/src'
+WARNING: GPU initialization took too long. Please run the NVIDIA persistence daemon.
+For more information, visit the following page:
+https://docs.nvidia.com/deploy/driver-persistence/index.html#persistence-daemon
+

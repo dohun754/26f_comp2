@@ -1,0 +1,22 @@
+\documentclass[border=2pt]{standalone}
+\input{../../script/figures/style.tex}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.4cm}, width=6.4cm, height=5.2cm,
+  xlabel={number of slices $S$}, ymode=log, xtick={3,4,5,6,7,8,9,10,11,12}, xmin=3, xmax=12,
+  ymin=1e-17, ymax=1e-3]
+\nextgroupplot[ylabel={$\max|\hat c-c|/(|A||B|)$}, title={\small (a) $\phi=0.5$}]
+\addplot[cV2] table[x=S,y=max_ab] {data/acc_s7_phi0.5.dat};
+\addplot[cV4] table[x=S,y=max_ab] {data/acc_b8_phi0.5.dat};
+\addplot[cU8] table[x=S,y=max_ab] {data/acc_u8_phi0.5.dat};
+\addplot[cDG, mark=none, dashed, domain=3:12] {1.081e-15};
+\nextgroupplot[title={\small (b) $\phi=2$}, legend to name=encleg, legend columns=4]
+\addplot[cV2] table[x=S,y=max_ab] {data/acc_s7_phi2.dat};
+\addplot[cV4] table[x=S,y=max_ab] {data/acc_b8_phi2.dat};
+\addplot[cU8] table[x=S,y=max_ab] {data/acc_u8_phi2.dat};
+\addplot[cDG, mark=none, dashed, domain=3:12] {1.238e-14};
+\legend{signed 7-bit, balanced 8-bit, u8 (truncated), cuBLAS DGEMM}
+\end{groupplot}
+\node[below] at ($(group c1r1.south)!0.5!(group c2r1.south)+(0,-1.0)$) {\ref{encleg}};
+\end{tikzpicture}
+\end{document}

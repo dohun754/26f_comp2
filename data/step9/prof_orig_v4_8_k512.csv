@@ -1,0 +1,8 @@
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+98.1,21670564,1,21670564.0,21670564.0,21670564,21670564,0.0,"void <unnamed>::fused_kernel<(int)8, (int)32, (bool)1, (int)2, (bool)1, (bool)1, (int)2>(const signed char *, const signed char *, unsigned long, int, int, int, const int *, const int *, int, int, double, double, double *, int, bool)"
+0.7,147713,1,147713.0,147713.0,147713,147713,0.0,"void split_cols<(int)2>(const double *, int, int, int, int, int, unsigned long, bool, const int *, signed char *)"
+0.6,134529,1,134529.0,134529.0,134529,134529,0.0,"void split_rows<(int)2>(const double *, int, int, int, int, int, int, unsigned long, bool, bool, const int *, signed char *)"
+0.3,71264,1,71264.0,71264.0,71264,71264,0.0,"row_exp(const double *, int, int, int, int *)"
+0.3,59233,1,59233.0,59233.0,59233,59233,0.0,"col_exp(const double *, int, int, int, int, int *)"
+0.0,1536,1,1536.0,1536.0,1536,1536,0.0,"fill_int(int *, int, int)"
+

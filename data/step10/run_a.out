@@ -1,0 +1,70 @@
+make: Entering directory '<home>/proj/src'
+/usr/local/cuda/bin/nvcc -O3 -std=c++17 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -DOZ_HAVE_CBLAS -I<home>/proj/ext/openblas/include -Xptxas -warn-spills -o ../bin/ozgemm ozgemm.cu ozaki.cu ozaki_fused.cu ozaki_mod.cu chol.cu testutil.cu -lcublas -lcusolver -L<home>/proj/ext/openblas/lib -lopenblas -Xlinker -rpath -Xlinker <home>/proj/ext/openblas/lib
+ozaki.cu(194): warning #128-D: loop is not reachable
+    for (int s = 0; s < S; ++s, q -= (ENC == ENC_U8 ? 8 : 7)) {
+    ^
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" at line 225
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" at line 259
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t) [with ENC=2]" at line 273
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi16ELb1ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 676 bytes spill stores, 680 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi16ELb1ELi0ELb1ELb1ELi4EEEvPKaS2_miiiPKiS4_iiddPdib', 144 bytes spill stores, 144 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi32ELb0ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 728 bytes spill stores, 732 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi32ELb0ELi0ELb1ELb1ELi4EEEvPKaS2_miiiPKiS4_iiddPdib', 84 bytes spill stores, 88 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi16ELb1ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 396 bytes spill stores, 400 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi32ELb0ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 396 bytes spill stores, 400 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi8ELi32ELb1ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 140 bytes spill stores, 140 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi8ELi32ELb0ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 120 bytes spill stores, 120 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi8ELi32ELb1ELi0ELb0ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 136 bytes spill stores, 136 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi8ELi32ELb1ELi0ELb1ELb0ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 124 bytes spill stores, 124 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi7ELi32ELb1ELi0ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 40 bytes spill stores, 48 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi16ELb1ELi1ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 164 bytes spill stores, 168 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi32ELb0ELi1ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 236 bytes spill stores, 244 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi16ELb1ELi1ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 68 bytes spill stores, 72 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi32ELb0ELi1ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 60 bytes spill stores, 68 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi16ELb1ELi2ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 164 bytes spill stores, 168 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi10ELi32ELb0ELi2ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 236 bytes spill stores, 244 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi16ELb1ELi2ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 68 bytes spill stores, 72 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function '_ZN46_GLOBAL__N__887644e6_14_ozaki_fused_cu_oz_tune12fused_kernelILi9ELi32ELb0ELi2ELb1ELb1ELi2EEEvPKaS2_miiiPKiS4_iiddPdib', 60 bytes spill stores, 68 bytes spill loads
+make: Leaving directory '<home>/proj/src'
+make: Entering directory '<home>/proj/src'
+/usr/local/cuda/bin/nvcc -O3 -std=c++20 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -DHAVE_OZIMMU -I<home>/proj/ext/ozimmu/include -DHAVE_GEMMUL8 -I<home>/proj/ext/gemmul8/include -DOZIMMU_FLAVOR=\"orig\" -o ../bin/extcmp_orig extcmp.cu ozimmu_nohook.cu ozaki.cu ozaki_fused.cu ozaki_mod.cu chol.cu testutil.cu \
+  <home>/proj/ext/ozimmu/orig/libozimmu.a <home>/proj/ext/gemmul8/lib/libgemmul8.a -lcublas -lcublasLt -lcusolver -lcuda -ldl
+ozaki.cu(194): warning #128-D: loop is not reachable
+    for (int s = 0; s < S; ++s, q -= (ENC == ENC_U8 ? 8 : 7)) {
+    ^
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" at line 225
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" at line 259
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t) [with ENC=2]" at line 273
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/usr/local/cuda/bin/nvcc -O3 -std=c++20 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -DHAVE_OZIMMU -I<home>/proj/ext/ozimmu/include -DHAVE_GEMMUL8 -I<home>/proj/ext/gemmul8/include -DOZIMMU_FLAVOR=\"ef\" -o ../bin/extcmp_ef extcmp.cu ozimmu_nohook.cu ozaki.cu ozaki_fused.cu ozaki_mod.cu chol.cu testutil.cu \
+  <home>/proj/ext/ozimmu/ef/libozimmu.a <home>/proj/ext/gemmul8/lib/libgemmul8.a -lcublas -lcublasLt -lcusolver -lcuda -ldl
+ozaki.cu(194): warning #128-D: loop is not reachable
+    for (int s = 0; s < S; ++s, q -= (ENC == ENC_U8 ? 8 : 7)) {
+    ^
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" at line 225
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" at line 259
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t) [with ENC=2]" at line 273
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+/usr/local/cuda/bin/nvcc -O3 -std=c++20 -arch=sm_75 -lineinfo -Xcompiler -fopenmp,-O3,-march=native -DHAVE_OZIMMU -I<home>/proj/ext/ozimmu/include -DHAVE_GEMMUL8 -I<home>/proj/ext/gemmul8/include -DOZIMMU_FLAVOR=\"h\" -o ../bin/extcmp_h extcmp.cu ozimmu_nohook.cu ozaki.cu ozaki_fused.cu ozaki_mod.cu chol.cu testutil.cu \
+  <home>/proj/ext/ozimmu/h/libozimmu.a <home>/proj/ext/gemmul8/lib/libgemmul8.a -lcublas -lcublasLt -lcusolver -lcuda -ldl
+ozaki.cu(194): warning #128-D: loop is not reachable
+    for (int s = 0; s < S; ++s, q -= (ENC == ENC_U8 ? 8 : 7)) {
+    ^
+          detected during:
+            instantiation of "void cut<ENC>(double, int, int8_t *, int, int, int, __nv_bool, __nv_bool) [with ENC=2]" at line 225
+            instantiation of "void split_rows<ENC>(const double *, int, int, int, int, int, int, size_t, __nv_bool, __nv_bool, const int *, int8_t *) [with ENC=2]" at line 259
+            instantiation of "void split_enc<ENC>(OzWorkspace &, const double *, int, const double *, int, __nv_bool, int, __nv_bool, cudaStream_t) [with ENC=2]" at line 273
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+make: Leaving directory '<home>/proj/src'
