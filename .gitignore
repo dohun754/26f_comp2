@@ -1,6 +1,7 @@
 bin/
 ext/
 results/
+_work/
 *.o
 tex/**/*.aux
 tex/**/*.bbl
